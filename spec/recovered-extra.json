@@ -1,0 +1,213 @@
+{
+  "binary": "D:\\REVERSE\\NuansaKits\\nuansakits.exe",
+  "binary_sha256": "fc2ab8ec7d62caf9d6f4357f6f3ca89dddf43b2fa3b862445791b75e9bc1cfa4",
+  "generated": "2026-12-17",
+  "items": [
+    {
+      "path": "app/tools/rig_capture.luau",
+      "file_offset": 14274637,
+      "bytes": 2926,
+      "sha256": "23b6677a0a1005a679cdaa932badcef77d1d2780863712d38d6ba27896c1bda2"
+    },
+    {
+      "path": "app/tools/avatar_export_parts.luau",
+      "file_offset": 14318656,
+      "bytes": 3113,
+      "sha256": "a3f7ea31f0d9e40ad16e87f2809fa3d435b1b7d9e263d9c2527740f8a42a1059"
+    },
+    {
+      "path": "app/tools/avatar_export_mesh.luau",
+      "file_offset": 14321866,
+      "bytes": 1992,
+      "sha256": "cb81f98278a31ee60f215cb17ea749fea5acf5e20c0d27ccbcf3d44048d5e426"
+    },
+    {
+      "path": "app/tools/ui_style_scan.luau",
+      "file_offset": 15308304,
+      "bytes": 6532,
+      "sha256": "4133b415083004648fad143d039c3b547c46b1012924eaa095948ce5d4d16a52"
+    },
+    {
+      "path": "app/tools/apply_animations.luau",
+      "file_offset": 15320120,
+      "bytes": 3134,
+      "sha256": "93c5a62d09c2346873890d43d632fef4f48feab3d389527fe1ba3fac2eccbe6e"
+    },
+    {
+      "path": "app/tools/scan_animations.luau",
+      "file_offset": 15345776,
+      "bytes": 2995,
+      "sha256": "f1e8c0f9421d9b417074be878e068c9e90a72ae14a2fc57f0fdb600e47d74569"
+    },
+    {
+      "path": "app/tools/avatar_candidates.luau",
+      "file_offset": 11993025,
+      "bytes": 439,
+      "sha256": "692ca81fb495650b04fd7e6f73bce7a2f50547c4b47a26fa4c2533b325743187"
+    },
+    {
+      "path": "app/tools/checkpoint.luau",
+      "file_offset": 11975961,
+      "bytes": 1488,
+      "sha256": "1c5ae63f97adf80c1367f1a2da1717b6f09514db9af5b53a99e7aaf1a3e91462"
+    },
+    {
+      "path": "app/tools/checkpoint_fetch.luau",
+      "file_offset": 11972809,
+      "bytes": 797,
+      "sha256": "bf62281058b413f86853ccf0dc432da3e90203c8afa2065a942c6bf0a3b23055"
+    },
+    {
+      "path": "app/tools/checkpoint_lib.luau",
+      "file_offset": 11973615,
+      "bytes": 623,
+      "sha256": "4cdc3eb6acaf30203349709f9eebc2bc7c3bedfcbb1a6fd323f3b8f5094d27d2"
+    },
+    {
+      "path": "app/tools/checkpoint_index.luau",
+      "file_offset": 11974425,
+      "bytes": 911,
+      "sha256": "1ad3c3da429858eaf78346d9ae1ef9d575daaa777927d3ba084d50794d491a53"
+    },
+    {
+      "path": "app/tools/nk_roblox.py",
+      "file_offset": 14277838,
+      "bytes": 12296,
+      "sha256": "70cb4c59e8ad2c4030c687eacb5d940eea4978033ccb79dfe235bb53dbe90b40"
+    },
+    {
+      "path": "app/tools/import_animation.luau",
+      "file_offset": 14290155,
+      "bytes": 3796,
+      "sha256": "2b0f0d829b8f5e89a26e04161e00ea545e6b91bda7c2057a87bb49cbab8b7c4b"
+    },
+    {
+      "path": "app/tools/wave_r15.rbxanim.json",
+      "file_offset": 14293979,
+      "bytes": 10866,
+      "sha256": "8bcbda9f98fffaff795c48e57c6da5f893ec38c3701bf8c66577765a0779251f"
+    },
+    {
+      "path": "app/tools/wave_r6.rbxanim.json",
+      "file_offset": 14304865,
+      "bytes": 4561,
+      "sha256": "6ba9bc21394e4e9dadc233be9c26b6152bf3bac67c7a85854221fabbb5c40b2b"
+    },
+    {
+      "path": "app/bridge/nk-convert.js",
+      "file_offset": 15323805,
+      "bytes": 16103,
+      "sha256": "68b5c7e7436e0858f353a70f47e4bb70309b88efefcb44121ec09686b8b45d9d"
+    },
+    {
+      "path": "app/bridge/nk-hook.js",
+      "file_offset": 15340391,
+      "bytes": 1884,
+      "sha256": "e52043c395c19e87d5de9cef264ef1b036bd361de63757aace66095fa242d841"
+    },
+    {
+      "path": "app/bridge/nk-auto-hook.js",
+      "file_offset": 15340391,
+      "bytes": 1884,
+      "sha256": "e52043c395c19e87d5de9cef264ef1b036bd361de63757aace66095fa242d841"
+    },
+    {
+      "path": "app/bridge/rig.luau",
+      "file_offset": 11953417,
+      "bytes": 5813,
+      "sha256": "c9a38784fc444e8117fc0678340f27e6ebe8b8ffa8205190c240e095a18f82bf"
+    },
+    {
+      "path": "app/bridge/nkvfx.luau",
+      "file_offset": 11959233,
+      "bytes": 13575,
+      "sha256": "71fca88e99b90c21ef28f51f7767328396f1d24a4f7601f7044cc982d644a68c",
+      "note": "extracted from the bridge-rig prompt resource after the rig builder"
+    },
+    {
+      "path": "app/init/tauri-drag-region.js",
+      "file_offset": 15385008,
+      "bytes": 4356,
+      "sha256": "67ac638bc512ad70ebb6f39c93803408cc21f1bc28ceb55c1c72f6619e20398d",
+      "note": "binary carries __TEMPLATE_os_name__; the app copy substitutes 'windows'"
+    },
+    {
+      "path": "app/skills/blender-extra/blender-asset-qa/SKILL.md",
+      "file_offset": 15038480,
+      "bytes": 6159,
+      "sha256": "16a6ca0c45143c4358b40879a80e156cb2175e8e37a808098f3d3c0e627a997d"
+    },
+    {
+      "path": "app/skills/blender-extra/blender-character-rigging/SKILL.md",
+      "file_offset": 15154401,
+      "bytes": 7738,
+      "sha256": "a86705ece0253848b8ba6cb83a6951ca9fc7fb96146dda7bd199b9ddf52125b0"
+    },
+    {
+      "path": "app/skills/blender-extra/blender-export-pipelines/SKILL.md",
+      "file_offset": 15071488,
+      "bytes": 6362,
+      "sha256": "6abef926f2712dad2d86e65bdaff7f1fd577cb44ef34a178479f152edc10fe65"
+    },
+    {
+      "path": "app/skills/blender-extra/blender-game-optimization/SKILL.md",
+      "file_offset": 15139401,
+      "bytes": 6955,
+      "sha256": "89469e54ec54dfeedfc1a12bfa281e797143bd9b2953636d5bfdddaef9e977d9"
+    },
+    {
+      "path": "app/skills/blender-extra/blender-retopology-uv/SKILL.md",
+      "file_offset": 15100365,
+      "bytes": 6241,
+      "sha256": "daa815155870ccd1956645a38744cdb08822a71dc2d2ec7c10fbf94280f3c967"
+    },
+    {
+      "path": "app/skills/blender-extra/blender-texture-baking/SKILL.md",
+      "file_offset": 15121350,
+      "bytes": 6687,
+      "sha256": "f261da398266a6a06b7cca0f83c2159306f60f93f0a26e0996305daabc9af610"
+    },
+    {
+      "path": "C:/Users/LENOVO/Documents/NuansaKits/.claude/skills/nk-blender-asset-qa/SKILL.md",
+      "workspace_template": true,
+      "bytes": 6159,
+      "sha256": "16a6ca0c45143c4358b40879a80e156cb2175e8e37a808098f3d3c0e627a997d",
+      "note": "derived from app/skills/blender-extra/blender-asset-qa/SKILL.md by the workspace frontmatter transform"
+    },
+    {
+      "path": "C:/Users/LENOVO/Documents/NuansaKits/.claude/skills/nk-blender-character-rigging/SKILL.md",
+      "workspace_template": true,
+      "bytes": 7738,
+      "sha256": "a86705ece0253848b8ba6cb83a6951ca9fc7fb96146dda7bd199b9ddf52125b0",
+      "note": "derived from app/skills/blender-extra/blender-character-rigging/SKILL.md by the workspace frontmatter transform"
+    },
+    {
+      "path": "C:/Users/LENOVO/Documents/NuansaKits/.claude/skills/nk-blender-export-pipelines/SKILL.md",
+      "workspace_template": true,
+      "bytes": 6362,
+      "sha256": "6abef926f2712dad2d86e65bdaff7f1fd577cb44ef34a178479f152edc10fe65",
+      "note": "derived from app/skills/blender-extra/blender-export-pipelines/SKILL.md by the workspace frontmatter transform"
+    },
+    {
+      "path": "C:/Users/LENOVO/Documents/NuansaKits/.claude/skills/nk-blender-game-optimization/SKILL.md",
+      "workspace_template": true,
+      "bytes": 6955,
+      "sha256": "89469e54ec54dfeedfc1a12bfa281e797143bd9b2953636d5bfdddaef9e977d9",
+      "note": "derived from app/skills/blender-extra/blender-game-optimization/SKILL.md by the workspace frontmatter transform"
+    },
+    {
+      "path": "C:/Users/LENOVO/Documents/NuansaKits/.claude/skills/nk-blender-retopology-uv/SKILL.md",
+      "workspace_template": true,
+      "bytes": 6241,
+      "sha256": "daa815155870ccd1956645a38744cdb08822a71dc2d2ec7c10fbf94280f3c967",
+      "note": "derived from app/skills/blender-extra/blender-retopology-uv/SKILL.md by the workspace frontmatter transform"
+    },
+    {
+      "path": "C:/Users/LENOVO/Documents/NuansaKits/.claude/skills/nk-blender-texture-baking/SKILL.md",
+      "workspace_template": true,
+      "bytes": 6687,
+      "sha256": "f261da398266a6a06b7cca0f83c2159306f60f93f0a26e0996305daabc9af610",
+      "note": "derived from app/skills/blender-extra/blender-texture-baking/SKILL.md by the workspace frontmatter transform"
+    }
+  ]
+}

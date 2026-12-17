@@ -1,0 +1,247 @@
+using System;
+using System.Collections.Generic;
+using System.Text.Json.Nodes;
+namespace NkHost;
+/// <summary>
+/// Dispatcher for the 106 recovered Tauri commands plus the built-in plugin
+/// commands (`plugin:window|*`, `plugin:event|*`, `plugin:dialog|open`,
+/// `plugin:opener|open_url`, `plugin:image|*`, `plugin:resources|close`).
+/// Handler names and argument keys come from `invoke-commands.txt` and the
+/// recovered `G()` contract in `assets/index-By9nNiUQ.js`.
+/// </summary>
+public static partial class Commands
+{
+    static readonly Dictionary<string, Func<JsonObject, AppState, BridgeCtx, TauriBridge, object?>> Table = new(StringComparer.Ordinal)
+    {
+        // ---- settings -------------------------------------------------------
+        ["get_settings"] = (_, s, _, _) => s.Settings,
+        ["save_settings"] = (a, s, _, _) => Settings(s, Json.Obj(a, "settings")),
+        ["reset_settings"] = (_, s, _, _) => Settings(s, null),
+        ["settings_path"] = (_, s, _, _) => SettingsStore.PathFor(s),
+        // ---- threads --------------------------------------------------------
+        ["threads_list"] = (_, s, _, _) => Threads.List(s),
+        ["thread_get"] = (a, s, _, _) => Threads.Get(s, Json.Str(a, "id")),
+        ["thread_save"] = (a, s, _, _) => Threads.Save(s, Json.Obj(a, "thread")),
+        ["thread_delete"] = (a, s, _, _) => Threads.Delete(s, Json.Str(a, "id")),
+        // ---- skills ---------------------------------------------------------
+        ["skills_list"] = (_, s, _, _) => Skills.List(s),
+        ["skill_save"] = (a, s, _, _) => { Skills.Save(s, Json.Obj(a, "skill")); return Skills.List(s); },
+        ["skill_delete"] = (a, s, _, _) => { Skills.Delete(s, Json.Str(a, "id")); return Skills.List(s); },
+        ["skill_set_enabled"] = (a, s, _, _) => { Skills.SetEnabled(s, Json.Str(a, "id"), Json.Bool(a, "enabled", true)); return s.Settings; },
+        ["skills_scan_folder"] = (a, s, _, _) => Skills.ScanFolder(s, Json.Str(a, "path")),
+        ["skills_fetch_url"] = (a, s, _, _) => Skills.FetchUrl(s, Json.Str(a, "url")),
+        ["skills_import"] = (a, s, _, _) => { Skills.Import(s, Json.Arr(a, "skills")); return Skills.List(s); },
+        // ---- assets ---------------------------------------------------------
+        ["assets_list"] = (_, s, _, _) => Assets.List(s),
+        ["asset_text"] = (a, s, _, _) => Assets.Text(s, Json.Str(a, "path")),
+        ["asset_data_url"] = (a, s, _, _) => Assets.DataUrl(s, Json.Str(a, "path")),
+        ["asset_base64"] = (a, s, _, _) => Assets.Base64(s, Json.Str(a, "path")),
+        ["asset_render"] = (a, s, _, _) => Assets.Render(s, Json.Str(a, "path"), Json.Long(a, "size", 512)),
+        ["asset_textures"] = (a, s, _, _) => Assets.Textures(s, Json.Str(a, "path")),
+        ["asset_upload"] = (a, s, _, _) => Assets.Upload(s, a),
+        ["uploads_history"] = (_, s, _, _) => Uploads.History(s),
+        ["upload_set_target"] = (a, s, _, _) => { Uploads.SetTarget(s, a.TryGetPropertyValue("target", out var t) ? t?.DeepClone() : null); return s.Settings; },
+        ["asset_download"] = (a, s, _, _) => Assets.Download(s, Json.Str(a, "input")),
+        ["blend_preview"] = (a, s, _, _) => Assets.BlendPreview(s, Json.Str(a, "path")),
+        // ---- iconsets -------------------------------------------------------
+        ["iconsets_list"] = (_, s, _, _) => IconSets.List(s),
+        ["iconset_save"] = (a, s, _, _) => IconSets.Save(s, Json.Str(a, "slug"), Json.Str(a, "text")),
+        ["iconset_delete"] = (a, s, _, _) => IconSets.Delete(s, Json.Str(a, "slug")),
+        ["iconset_write_svgs"] = (a, s, _, _) => IconSets.WriteSvgs(s, Json.Str(a, "slug"), Json.Arr(a, "files")),
+        // ---- rigs -----------------------------------------------------------
+        ["rigs_list"] = (_, s, _, _) => Rigs.List(s),
+        ["rig_capture"] = (a, s, _, _) => Rigs.Capture(s, Json.Str(a, "label")),
+        ["rig_delete"] = (a, s, _, _) => Rigs.Delete(s, Json.Str(a, "id")),
+        // ---- ui style -------------------------------------------------------
+        ["ui_style_get"] = (_, s, _, _) => UiStyle.Get(s),
+        ["ui_style_scan"] = (a, s, _, _) => UiStyle.Scan(s, Json.Bool(a, "playing")),
+        ["ui_style_pin"] = (a, s, _, _) => UiStyle.Pin(s, Json.Arr(a, "guis")),
+        // ---- avatar ---------------------------------------------------------
+        ["avatar_candidates"] = (_, s, _, _) => Avatar.Candidates(s),
+        ["avatar_attach_obj"] = (a, s, _, _) => Avatar.AttachObj(s, Json.Str(a, "id"), Json.Str(a, "objPath")),
+        ["avatar_export"] = (a, s, _, _) => Avatar.Export(s, Json.Str(a, "modelPath"), Json.Str(a, "label")),
+        // ---- studio (Roblox Studio MCP) ------------------------------------
+        ["studio_connect"] = (_, s, c, b) => Studio.Connect(s, c, b),
+        ["studio_disconnect"] = (_, s, _, _) => Studio.Disconnect(s),
+        ["studio_call"] = (a, s, _, _) => Studio.Call(s, Json.Str(a, "name"), a.TryGetPropertyValue("args", out var ar) ? ar : null, raw: true),
+        ["studio_call_json"] = (a, s, _, _) => Studio.Call(s, Json.Str(a, "name"), a.TryGetPropertyValue("args", out var ar2) ? ar2 : null, raw: false),
+        ["studio_set_target"] = (a, s, _, _) => Studio.SetTarget(s, Json.Str(a, "id"), Json.Str(a, "name")),
+        // ---- agent ----------------------------------------------------------
+        ["agent_start"] = (_, s, c, b) => Agent.Start(s, c, b),
+        ["agent_stop"] = (_, s, _, _) => Agent.Stop(s),
+        ["agent_new_session"] = (a, s, _, _) => Agent.NewSession(s, a),
+        ["agent_load_session"] = (a, s, _, _) => Agent.LoadSession(s, Json.Str(a, "sessionId")),
+        ["agent_cancel"] = (a, s, _, _) => Agent.Cancel(s, Json.Str(a, "sessionId")),
+        ["agent_permission"] = (a, s, _, _) => Agent.Permission(s, Json.Str(a, "key"), a.TryGetPropertyValue("optionId", out var oid) ? oid?.ToString() : null),
+        ["agent_set_mode"] = (a, s, _, _) => Agent.SetMode(s, Json.Str(a, "sessionId"), Json.Str(a, "modeId")),
+        ["agent_set_model"] = (a, s, _, _) => Agent.SetModel(s, Json.Str(a, "sessionId"), Json.Str(a, "modelId")),
+        ["agent_set_config"] = (a, s, _, _) => Agent.SetConfig(s, Json.Str(a, "sessionId"), Json.Str(a, "configId"), a.TryGetPropertyValue("value", out var v) ? v?.DeepClone() : null),
+        ["agent_compact"] = (a, s, _, _) => Agent.Compact(s, Json.Str(a, "sessionId"), Json.Str(a, "focus")),
+        ["agent_prompt"] = (a, s, c, b) => Agent.Prompt(s, a, c, b),
+        ["improve_prompt"] = (a, s, _, _) => Agent.ImprovePrompt(s, Json.Str(a, "text")),
+        // ---- checkpoints ----------------------------------------------------
+        ["checkpoint_list"] = (a, s, _, _) => Checkpoints.List(s, Json.Str(a, "threadId")),
+        ["checkpoint_diff"] = (a, s, _, _) => Checkpoints.Diff(s, Json.Str(a, "id")),
+        ["checkpoint_revert"] = (a, s, _, _) => Checkpoints.Revert(s, Json.Str(a, "id"), Json.Str(a, "key")),
+        // ---- capture / animation -------------------------------------------
+        ["eyes_capture"] = (a, s, _, _) => Capture.Eyes(s, Json.Str(a, "source")),
+        ["anim_scan"] = (a, s, _, _) => Animation.Scan(s, Json.Str(a, "studioId")),
+        ["anim_transfer"] = (a, s, _, _) => Animation.Transfer(s, Json.Arr(a, "ids")),
+        ["anim_apply"] = (a, s, _, _) => Animation.Apply(s, Json.Str(a, "studioId"), Json.Obj(a, "map")),
+        // ---- Claude Design bridge -------------------------------------------
+        ["cd_list"] = (_, s, _, _) => CdBridge.List(s),
+        ["cd_import"] = (a, s, _, _) => CdBridge.Import(s, Json.Str(a, "path")),
+        ["cd_build_page"] = (a, s, _, _) => CdBridge.BuildPage(s, Json.Str(a, "slug")),
+        ["cd_save"] = (a, s, _, _) => CdBridge.Save(s, Json.Str(a, "slug"), Json.Str(a, "name"), a.TryGetPropertyValue("data", out var d) ? d?.ToString() : "", Json.Bool(a, "base64")),
+        ["cd_scripts"] = (_, s, _, _) => CdBridge.Scripts(s),
+        // ---- account / wallet / setup --------------------------------------
+        ["account_status"] = (_, s, _, _) => Account.Status(s),
+        ["account_login"] = (_, s, c, b) => Account.Login(s, c, b),
+        ["account_logout"] = (_, s, _, _) => Account.Logout(s),
+        ["account_cancel_login"] = (_, s, _, _) => Account.CancelLogin(s),
+        ["account_add_cookie"] = (a, s, _, _) => { Account.AddCookie(s, Json.Str(a, "cookie")); return s.Settings; },
+        ["account_add_studio"] = (_, s, _, _) => { Account.AddStudio(s); return s.Settings; },
+        ["account_add_api_key"] = (a, s, _, _) => { Account.AddApiKey(s, Json.Str(a, "key")); return s.Settings; },
+        ["account_remove"] = (a, s, _, _) => { Account.Remove(s, Json.Str(a, "id")); return s.Settings; },
+        ["account_groups"] = (a, s, _, _) => Account.Groups(s, Json.Str(a, "userId")),
+        ["wallet_status"] = (_, s, _, _) => Wallet.Status(s),
+        ["wallet_redeem"] = (a, s, _, _) => Wallet.Redeem(s, Json.Str(a, "code")),
+        ["wallet_purchase"] = (a, s, _, _) => Wallet.Purchase(s, Json.Long(a, "credits")),
+        ["wallet_topups"] = (_, s, _, _) => Wallet.Topups(s),
+        ["wallet_topup"] = (a, s, _, _) => Wallet.Topup(s, Json.Long(a, "amount", 50000)),
+        ["wallet_topup_status"] = (a, s, _, _) => Wallet.TopupStatus(s, Json.Str(a, "id")),
+        ["update_install"] = (_, s, _, _) => Updates.Install(s),
+        ["setup_check"] = (_, s, _, _) => Setup.Check(s),
+        ["setup_install"] = (a, s, _, _) => Setup.Install(s, Json.Str(a, "package")),
+        ["setup_sign_in"] = (a, s, c, b) => Setup.SignIn(s, Json.Str(a, "which"), c, b),
+        ["voice_status"] = (_, s, _, _) => Voice.Status(s),
+        ["voice_install"] = (_, s, _, _) => Voice.Install(s),
+        ["voice_remove"] = (_, s, _, _) => Voice.Remove(s),
+        ["voice_start"] = (_, s, _, _) => Voice.Start(s),
+        ["voice_stop"] = (_, s, _, _) => Voice.Stop(s),
+        ["voice_cancel"] = (_, s, _, _) => Voice.Cancel(s),
+        ["voice_devices"] = (_, s, _, _) => Voice.Devices(s),
+        ["obsidian_status"] = (_, s, _, _) => Obsidian.Status(s),
+        ["obsidian_create_vault"] = (a, s, _, _) => Obsidian.CreateVault(s, Json.Str(a, "path")),
+        ["obsidian_open"] = (_, s, _, _) => Obsidian.Open(s),
+        ["memory_info"] = (_, s, _, _) => Memory.Info(s),
+        ["memory_open"] = (_, s, _, _) => Memory.Open(s),
+        ["providers_save"] = (a, s, _, _) => { Providers.Save(s, Json.Obj(a, "provider"), a.TryGetPropertyValue("apiKey", out var k) ? k : null); return s.Settings; },
+        ["providers_delete"] = (a, s, _, _) => { Providers.Delete(s, Json.Str(a, "id")); return s.Settings; },
+        ["providers_fetch_models"] = (a, s, _, _) => { Providers.FetchModels(s, Json.Str(a, "id")); return s.Settings; },
+        ["remote_info"] = (_, s, _, _) => Remote.Info(s),
+        ["remote_start"] = (a, s, c, b) => Remote.Start(s, Json.Str(a, "pcId"), Json.Str(a, "name"), c, b),
+        ["remote_stop"] = (_, s, _, _) => Remote.Stop(s),
+        ["remote_send"] = (a, s, _, _) => Remote.Send(s, a),
+        ["discord_presence"] = (a, s, _, _) => Presence.Set(s, a.TryGetPropertyValue("status", out var st) ? st?.DeepClone() : null),
+        ["attach_bytes"] = (a, s, _, _) => Attachments.Bytes(s, Json.Str(a, "name"), Json.Str(a, "data")),
+        ["attach_paths"] = (a, s, _, _) => Attachments.Paths(s, Json.Arr(a, "paths")),
+        // ---- plugin surface -------------------------------------------------
+        ["plugin:event|listen"] = (a, s, c, b) => Plugins.Listen(s, c, a),
+        ["plugin:event|unlisten"] = (a, s, c, _) => Plugins.Unlisten(s, a),
+        ["plugin:event|emit"] = (a, s, c, _) => Plugins.Emit(s, c, a),
+        ["plugin:event|emit_to"] = (a, s, c, _) => Plugins.Emit(s, c, a),
+        ["plugin:window|create"] = (a, _, _, _) => Plugins.WindowCall("create", a),
+        ["plugin:window|minimize"] = (a, _, _, _) => Plugins.WindowCall("minimize", a),
+        ["plugin:window|unminimize"] = (a, _, _, _) => Plugins.WindowCall("unminimize", a),
+        ["plugin:window|maximize"] = (a, _, _, _) => Plugins.WindowCall("maximize", a),
+        ["plugin:window|unmaximize"] = (a, _, _, _) => Plugins.WindowCall("unmaximize", a),
+        ["plugin:window|toggle_maximize"] = (a, _, _, _) => Plugins.WindowCall("toggle_maximize", a),
+        ["plugin:window|internal_toggle_maximize"] = (a, _, _, _) => Plugins.WindowCall("internal_toggle_maximize", a),
+        ["plugin:window|is_maximized"] = (a, _, _, _) => Plugins.WindowCall("is_maximized", a),
+        ["plugin:window|is_minimized"] = (a, _, _, _) => Plugins.WindowCall("is_minimized", a),
+        ["plugin:window|is_focused"] = (a, _, _, _) => Plugins.WindowCall("is_focused", a),
+        ["plugin:window|is_fullscreen"] = (a, _, _, _) => Plugins.WindowCall("is_fullscreen", a),
+        ["plugin:window|is_decorated"] = (a, _, _, _) => Plugins.WindowCall("is_decorated", a),
+        ["plugin:window|is_resizable"] = (a, _, _, _) => Plugins.WindowCall("is_resizable", a),
+        ["plugin:window|is_enabled"] = (a, _, _, _) => Plugins.WindowCall("is_enabled", a),
+        ["plugin:window|is_visible"] = (a, _, _, _) => Plugins.WindowCall("is_visible", a),
+        ["plugin:window|is_always_on_top"] = (a, _, _, _) => Plugins.WindowCall("is_always_on_top", a),
+        ["plugin:window|is_maximizable"] = (a, _, _, _) => Plugins.WindowCall("is_maximizable", a),
+        ["plugin:window|is_minimizable"] = (a, _, _, _) => Plugins.WindowCall("is_minimizable", a),
+        ["plugin:window|is_closable"] = (a, _, _, _) => Plugins.WindowCall("is_closable", a),
+        ["plugin:window|close"] = (a, _, _, _) => Plugins.WindowCall("close", a),
+        ["plugin:window|destroy"] = (a, _, _, _) => Plugins.WindowCall("destroy", a),
+        ["plugin:window|hide"] = (a, _, _, _) => Plugins.WindowCall("hide", a),
+        ["plugin:window|show"] = (a, _, _, _) => Plugins.WindowCall("show", a),
+        ["plugin:window|set_focus"] = (a, _, _, _) => Plugins.WindowCall("set_focus", a),
+        ["plugin:window|center"] = (a, _, _, _) => Plugins.WindowCall("center", a),
+        ["plugin:window|start_dragging"] = (a, _, _, _) => Plugins.WindowCall("start_dragging", a),
+        ["plugin:window|start_resize_dragging"] = (a, _, _, _) => Plugins.WindowCall("start_resize_dragging", a),
+        ["plugin:window|inner_size"] = (a, _, _, _) => Plugins.WindowCall("inner_size", a),
+        ["plugin:window|outer_size"] = (a, _, _, _) => Plugins.WindowCall("outer_size", a),
+        ["plugin:window|inner_position"] = (a, _, _, _) => Plugins.WindowCall("inner_position", a),
+        ["plugin:window|outer_position"] = (a, _, _, _) => Plugins.WindowCall("outer_position", a),
+        ["plugin:window|scale_factor"] = (a, _, _, _) => Plugins.WindowCall("scale_factor", a),
+        ["plugin:window|set_title"] = (a, _, _, _) => Plugins.WindowCall("set_title", a),
+        ["plugin:window|set_size"] = (a, _, _, _) => Plugins.WindowCall("set_size", a),
+        ["plugin:window|set_position"] = (a, _, _, _) => Plugins.WindowCall("set_position", a),
+        ["plugin:window|set_min_size"] = (a, _, _, _) => Plugins.WindowCall("set_min_size", a),
+        ["plugin:window|set_max_size"] = (a, _, _, _) => Plugins.WindowCall("set_max_size", a),
+        ["plugin:window|set_size_constraints"] = (a, _, _, _) => Plugins.WindowCall("set_size_constraints", a),
+        ["plugin:window|set_resizable"] = (a, _, _, _) => Plugins.WindowCall("set_resizable", a),
+        ["plugin:window|set_enabled"] = (a, _, _, _) => Plugins.WindowCall("set_enabled", a),
+        ["plugin:window|set_decorations"] = (a, _, _, _) => Plugins.WindowCall("set_decorations", a),
+        ["plugin:window|set_shadow"] = (a, _, _, _) => Plugins.WindowCall("set_shadow", a),
+        ["plugin:window|set_always_on_top"] = (a, _, _, _) => Plugins.WindowCall("set_always_on_top", a),
+        ["plugin:window|set_always_on_bottom"] = (a, _, _, _) => Plugins.WindowCall("set_always_on_bottom", a),
+        ["plugin:window|set_fullscreen"] = (a, _, _, _) => Plugins.WindowCall("set_fullscreen", a),
+        ["plugin:window|set_fullscreen_on_monitor"] = (a, _, _, _) => Plugins.WindowCall("set_fullscreen_on_monitor", a),
+        ["plugin:window|set_simple_fullscreen"] = (a, _, _, _) => Plugins.WindowCall("set_simple_fullscreen", a),
+        ["plugin:window|set_maximizable"] = (a, _, _, _) => Plugins.WindowCall("set_maximizable", a),
+        ["plugin:window|set_minimizable"] = (a, _, _, _) => Plugins.WindowCall("set_minimizable", a),
+        ["plugin:window|set_closable"] = (a, _, _, _) => Plugins.WindowCall("set_closable", a),
+        ["plugin:window|set_focusable"] = (a, _, _, _) => Plugins.WindowCall("set_focusable", a),
+        ["plugin:window|set_content_protected"] = (a, _, _, _) => Plugins.WindowCall("set_content_protected", a),
+        ["plugin:window|set_ignore_cursor_events"] = (a, _, _, _) => Plugins.WindowCall("set_ignore_cursor_events", a),
+        ["plugin:window|set_visible_on_all_workspaces"] = (a, _, _, _) => Plugins.WindowCall("set_visible_on_all_workspaces", a),
+        ["plugin:window|set_skip_taskbar"] = (a, _, _, _) => Plugins.WindowCall("set_skip_taskbar", a),
+        ["plugin:window|set_cursor_grab"] = (a, _, _, _) => Plugins.WindowCall("set_cursor_grab", a),
+        ["plugin:window|set_cursor_visible"] = (a, _, _, _) => Plugins.WindowCall("set_cursor_visible", a),
+        ["plugin:window|set_cursor_icon"] = (a, _, _, _) => Plugins.WindowCall("set_cursor_icon", a),
+        ["plugin:window|set_cursor_position"] = (a, _, _, _) => Plugins.WindowCall("set_cursor_position", a),
+        ["plugin:window|set_effects"] = (a, _, _, _) => Plugins.WindowCall("set_effects", a),
+        ["plugin:window|set_title_bar_style"] = (a, _, _, _) => Plugins.WindowCall("set_title_bar_style", a),
+        ["plugin:window|set_theme"] = (a, _, _, _) => Plugins.WindowCall("set_theme", a),
+        ["plugin:window|set_background_color"] = (a, _, _, _) => Plugins.WindowCall("set_background_color", a),
+        ["plugin:window|set_icon"] = (a, _, _, _) => Plugins.WindowCall("set_icon", a),
+        ["plugin:window|set_overlay_icon"] = (a, _, _, _) => Plugins.WindowCall("set_overlay_icon", a),
+        ["plugin:window|set_badge_count"] = (a, _, _, _) => Plugins.WindowCall("set_badge_count", a),
+        ["plugin:window|set_badge_label"] = (a, _, _, _) => Plugins.WindowCall("set_badge_label", a),
+        ["plugin:window|set_progress_bar"] = (a, _, _, _) => Plugins.WindowCall("set_progress_bar", a),
+        ["plugin:window|request_user_attention"] = (a, _, _, _) => Plugins.WindowCall("request_user_attention", a),
+        ["plugin:window|theme"] = (a, _, _, _) => Plugins.WindowCall("theme", a),
+        ["plugin:window|title"] = (a, _, _, _) => Plugins.WindowCall("title", a),
+        ["plugin:window|activity_name"] = (a, _, _, _) => Plugins.WindowCall("activity_name", a),
+        ["plugin:window|scene_identifier"] = (a, _, _, _) => Plugins.WindowCall("scene_identifier", a),
+        ["plugin:window|get_all_windows"] = (a, _, _, _) => Plugins.WindowCall("get_all_windows", a),
+        ["plugin:dialog|open"] = (a, _, _, _) => Plugins.DialogOpen(a),
+        ["plugin:dialog|save"] = (a, _, _, _) => Plugins.DialogSave(a),
+        ["plugin:dialog|message"] = (a, _, _, _) => Plugins.DialogMessage(a),
+        ["plugin:opener|open_url"] = (a, _, _, _) => Plugins.OpenUrl(Json.Str(a, "url")),
+        ["plugin:opener|reveal_item_in_dir"] = (a, _, _, _) => Plugins.Reveal(Json.Str(a, "path")),
+        ["plugin:image|from_path"] = (a, _, _, _) => Plugins.ImageFromPath(Json.Str(a, "path")),
+        ["plugin:image|from_bytes"] = (a, _, _, _) => Plugins.ImageFromBytes(a),
+        ["plugin:image|new"] = (a, _, _, _) => Plugins.ImageNew(a),
+        ["plugin:image|rgba"] = (a, _, _, _) => Plugins.ImageRgba(a),
+        ["plugin:image|size"] = (a, _, _, _) => Plugins.ImageSize(a),
+        ["plugin:resources|close"] = (a, _, _, _) => Plugins.ResourceClose(a),
+    };
+    public static object? Run(string command, JsonObject args, AppState state, BridgeCtx ctx, TauriBridge bridge)
+    {
+        if (Table.TryGetValue(command, out var handler))
+            return handler(args, state, ctx, bridge);
+        throw BridgeError.Err($"Command {command} not found");
+    }
+    static JsonObject Settings(AppState st, JsonObject? settings)
+    {
+        var next = settings == null ? SettingsStore.Defaults() : (JsonObject)settings.DeepClone();
+        SettingsStore.Save(st, next);
+        return st.Settings;
+    }
+    internal static string Root(AppState st) => st.ResourceDir;
+    internal static string WorkDir(AppState st) =>
+        Json.Str(st.Settings, "workspaceDir", DefaultWorkspace());
+    internal static string DefaultWorkspace() =>
+        System.IO.Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), "Documents", "NuansaKits");
+}

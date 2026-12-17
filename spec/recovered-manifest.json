@@ -1,0 +1,1099 @@
+{
+  "binary": "D:\\REVERSE\\NuansaKits\\nuansakits.exe",
+  "binary_sha256": "fc2ab8ec7d62caf9d6f4357f6f3ca89dddf43b2fa3b862445791b75e9bc1cfa4",
+  "generated": "2026-12-05T12:07:50.923Z",
+  "files": [
+    {
+      "path": "frontend/updates/0223-skill-import.webp",
+      "bytes": 82566,
+      "sha256": "22402a46222e9a89a991ca87ce3ccf92f6de7e9a8f208336bbbcbf6acac450df",
+      "source": "tauri-asset",
+      "file_offset": 11995807,
+      "stored_bytes": 78644,
+      "brotli": true
+    },
+    {
+      "path": "frontend/assets/nuansakits-mark-CU3AFxKx.png",
+      "bytes": 193083,
+      "sha256": "10f0712a2505a1f3f0503c058c025c2b313c484a25c47eb65869409aa50d6f08",
+      "source": "tauri-asset",
+      "file_offset": 12074487,
+      "stored_bytes": 193088,
+      "brotli": true
+    },
+    {
+      "path": "frontend/updates/0234-voice.webp",
+      "bytes": 42504,
+      "sha256": "53cb1910b20ad0dd30af259efe3c333904f068559eeb073a00fa8becfc277046",
+      "source": "tauri-asset",
+      "file_offset": 12267599,
+      "stored_bytes": 41736,
+      "brotli": true
+    },
+    {
+      "path": "frontend/assets/index-DnG6UmNa.css",
+      "bytes": 80199,
+      "sha256": "53b489d38cbdf06d5195310bc2156a36c0f35ec54f1f4a444cacf3d850fc12b4",
+      "source": "tauri-asset",
+      "file_offset": 12309361,
+      "stored_bytes": 14690,
+      "brotli": true
+    },
+    {
+      "path": "frontend/assets/webview-B2UfkkNv.js",
+      "bytes": 3223,
+      "sha256": "e2226b7b205748bd8c90fead6ab90a30fb0387bf33ce97eb4c32b8992b398d09",
+      "source": "tauri-asset",
+      "file_offset": 12324078,
+      "stored_bytes": 996,
+      "brotli": true
+    },
+    {
+      "path": "frontend/updates/0229-credits.webp",
+      "bytes": 85688,
+      "sha256": "80d2cea6ea1132b32afc07ac5d1905a0588c2269929024070b6b5afa21a0cbfb",
+      "source": "tauri-asset",
+      "file_offset": 12325100,
+      "stored_bytes": 82725,
+      "brotli": true
+    },
+    {
+      "path": "frontend/updates/0200-main.webp",
+      "bytes": 154050,
+      "sha256": "16df4277aa59870a983146f9f41aa853a9ce9be1350cf723a507edf91ea0351e",
+      "source": "tauri-asset",
+      "file_offset": 12407848,
+      "stored_bytes": 148427,
+      "brotli": true
+    },
+    {
+      "path": "frontend/updates/0215-setup.webp",
+      "bytes": 91330,
+      "sha256": "0485985f3dea487abbe5153d793d5d529b645715fed85d30a037f213dc6b1e25",
+      "source": "tauri-asset",
+      "file_offset": 12556299,
+      "stored_bytes": 88518,
+      "brotli": true
+    },
+    {
+      "path": "frontend/updates/0231-topup.webp",
+      "bytes": 82054,
+      "sha256": "c34206371d4870727b4d9205ac93d9634761e01fad764c1cac8f6bc785c12202",
+      "source": "tauri-asset",
+      "file_offset": 12644841,
+      "stored_bytes": 79284,
+      "brotli": true
+    },
+    {
+      "path": "frontend/updates/0209-memory.webp",
+      "bytes": 123830,
+      "sha256": "e5e0308c54e9bdb070eb813fe077d3515f77dd89fe37517e84c984e4b7a40595",
+      "source": "tauri-asset",
+      "file_offset": 12724150,
+      "stored_bytes": 121089,
+      "brotli": true
+    },
+    {
+      "path": "frontend/updates/0219-animations.webp",
+      "bytes": 58366,
+      "sha256": "2327429980a8d8274f14e82774b6dc5db4ad82e6e9742c3e7053e8971237a5ff",
+      "source": "tauri-asset",
+      "file_offset": 12845268,
+      "stored_bytes": 57759,
+      "brotli": true
+    },
+    {
+      "path": "frontend/updates/0216-remote.webp",
+      "bytes": 67178,
+      "sha256": "dbfa7e175f24e7194bac9568116a4539f34aaf892887a21336ddeee867345b4b",
+      "source": "tauri-asset",
+      "file_offset": 12903052,
+      "stored_bytes": 63854,
+      "brotli": true
+    },
+    {
+      "path": "frontend/updates/0206-icons.webp",
+      "bytes": 166148,
+      "sha256": "ae973c650ad09ce77ebb5cdf4a01f9bc975cb7ee47eea20bb1e1a631dac3a57f",
+      "source": "tauri-asset",
+      "file_offset": 12966930,
+      "stored_bytes": 161289,
+      "brotli": true
+    },
+    {
+      "path": "frontend/assets/index-By9nNiUQ.js",
+      "bytes": 1379703,
+      "sha256": "6df49c63679fb896c5b69db6a161d6e79684b9e0ddc8f90a32a73c1eacf3d6ad",
+      "source": "tauri-asset",
+      "file_offset": 13128244,
+      "stored_bytes": 347726,
+      "brotli": true
+    },
+    {
+      "path": "frontend/index.html",
+      "bytes": 490,
+      "sha256": "0d0a9bff8c67d0dc757149b2226b8bde2785015755947356d146517158e33e8c",
+      "source": "tauri-asset",
+      "file_offset": 13475981,
+      "stored_bytes": 225,
+      "brotli": true
+    },
+    {
+      "path": "frontend/assets/nuansakits-full-HUw2VXAg.png",
+      "bytes": 552676,
+      "sha256": "ca33386811c5715f4541fde1fab78bbdb3e1f49fa5c884cffb216153c39de35c",
+      "source": "tauri-asset",
+      "file_offset": 13476242,
+      "stored_bytes": 552681,
+      "brotli": true
+    },
+    {
+      "path": "frontend/updates/0232-blender-mcp.webp",
+      "bytes": 92122,
+      "sha256": "6643d460f2442f19b860d097353fd13feaa46e4cc8fb775d4b3a339480648ad1",
+      "source": "tauri-asset",
+      "file_offset": 14028953,
+      "stored_bytes": 89088,
+      "brotli": true
+    },
+    {
+      "path": "frontend/updates/0235-microphone.webp",
+      "bytes": 51380,
+      "sha256": "b0ad274ddc396e62c27fdac38b7c2d7046cb79b5270e53a6959191aef0efb754",
+      "source": "tauri-asset",
+      "file_offset": 14118070,
+      "stored_bytes": 49935,
+      "brotli": true
+    },
+    {
+      "path": "frontend/updates/0217-agents.webp",
+      "bytes": 90312,
+      "sha256": "1dd102a21235aa4336fc65aedab35cd1ed671e8426e4e491dec3d19338f20f1c",
+      "source": "tauri-asset",
+      "file_offset": 14168030,
+      "stored_bytes": 87480,
+      "brotli": true
+    },
+    {
+      "path": "skills/blender-core/references/api-changes-5x.md",
+      "bytes": 9347,
+      "sha256": "e34f2e39a97833d75b6177c2e281ff9481405efd88bfd2d67003560f0c421fe1",
+      "source": "embedded-skill-file",
+      "file_offset": 15011242,
+      "stored_bytes": 9347,
+      "brotli": false
+    },
+    {
+      "path": "skills/blender-core/references/bpy-patterns.md",
+      "bytes": 7793,
+      "sha256": "ba7bbc708bf198bdcdfa59d9d41d830a4ae119c24ae9457830b73d9e818e2af8",
+      "source": "embedded-skill-file",
+      "file_offset": 15020615,
+      "stored_bytes": 7793,
+      "brotli": false
+    },
+    {
+      "path": "skills/blender-core/scripts/_bpyx.py",
+      "bytes": 4524,
+      "sha256": "90f44d70198b199cd922e4e57f7e55c56a3041d3a498ef7d444b019f9795d2ff",
+      "source": "embedded-skill-file",
+      "file_offset": 15028424,
+      "stored_bytes": 4524,
+      "brotli": false
+    },
+    {
+      "path": "skills/blender-core/scripts/env_report.py",
+      "bytes": 2015,
+      "sha256": "e628feed806dd265e0c1ce803d92591aac208a9f463d8c47cbb939476d3b347a",
+      "source": "embedded-skill-file",
+      "file_offset": 15032969,
+      "stored_bytes": 2015,
+      "brotli": false
+    },
+    {
+      "path": "skills/blender-core/scripts/run_in_blender.py",
+      "bytes": 3292,
+      "sha256": "e97e078c1b52475d386af2b8f9d27c7578a55c250ccd43ff50bed9c33d380355",
+      "source": "embedded-skill-file",
+      "file_offset": 15035009,
+      "stored_bytes": 3292,
+      "brotli": false
+    },
+    {
+      "path": "skills/blender-core/scripts/qa_check.py",
+      "bytes": 20244,
+      "sha256": "37d01051f98fdafd3a9f13f7525804174c68a7bacb446d5bd5b2f43fc2785cca",
+      "source": "embedded-skill-file",
+      "file_offset": 15044658,
+      "stored_bytes": 20244,
+      "brotli": false
+    },
+    {
+      "path": "skills/blender-core/scripts/review_shots.py",
+      "bytes": 6443,
+      "sha256": "63da4d7a3a42e81b51773071bdad3eba74fcacd3cf54df4364bd5676ef24a647",
+      "source": "embedded-skill-file",
+      "file_offset": 15064925,
+      "stored_bytes": 6443,
+      "brotli": false
+    },
+    {
+      "path": "skills/blender-core/references/godot-web.md",
+      "bytes": 3025,
+      "sha256": "67d2f57f75c40466039346d770ff8e622844c1f2d171d98fdef2ed300d2c2dfd",
+      "source": "embedded-skill-file",
+      "file_offset": 15077873,
+      "stored_bytes": 3025,
+      "brotli": false
+    },
+    {
+      "path": "skills/blender-core/references/roblox.md",
+      "bytes": 4001,
+      "sha256": "b19933f97b20765e8c00601cbfb9ea208b5e89b35f99e2341248db96cf868cba",
+      "source": "embedded-skill-file",
+      "file_offset": 15080918,
+      "stored_bytes": 4001,
+      "brotli": false
+    },
+    {
+      "path": "skills/blender-core/references/unity.md",
+      "bytes": 2357,
+      "sha256": "117a60337530012f7771f26ad1f5781f9ecbd0e64fcb65ccae96e80e30006e1b",
+      "source": "embedded-skill-file",
+      "file_offset": 15084938,
+      "stored_bytes": 2357,
+      "brotli": false
+    },
+    {
+      "path": "skills/blender-core/references/unreal.md",
+      "bytes": 3200,
+      "sha256": "377e784aa26bf0f634039f31d33b8d47800708f5d280cc518030db4e0d7005bc",
+      "source": "embedded-skill-file",
+      "file_offset": 15087315,
+      "stored_bytes": 3200,
+      "brotli": false
+    },
+    {
+      "path": "skills/blender-core/scripts/export_asset.py",
+      "bytes": 9611,
+      "sha256": "58534892042e5c954f0875b3b41b45c2609b7a4ec5dc44f6c06922b06cbd6c88",
+      "source": "embedded-skill-file",
+      "file_offset": 15090538,
+      "stored_bytes": 9611,
+      "brotli": false
+    },
+    {
+      "path": "skills/blender-core/scripts/auto_retopo.py",
+      "bytes": 4594,
+      "sha256": "dfa69d072a1323a99fbd45fc0beda0ff1b30c40a2faeb2823998db9953b02f00",
+      "source": "embedded-skill-file",
+      "file_offset": 15106628,
+      "stored_bytes": 4594,
+      "brotli": false
+    },
+    {
+      "path": "skills/blender-core/scripts/texel_density.py",
+      "bytes": 4693,
+      "sha256": "9fd15366aa20aa3005163745b12aae216c0b23a5fdafa0bbec98c1786f0c3cd6",
+      "source": "embedded-skill-file",
+      "file_offset": 15111246,
+      "stored_bytes": 4693,
+      "brotli": false
+    },
+    {
+      "path": "skills/blender-core/scripts/uv_pack.py",
+      "bytes": 5243,
+      "sha256": "863fd392d1eecb79f4ca918deb12de5a3e58561de3795b07b5a4936794de855b",
+      "source": "embedded-skill-file",
+      "file_offset": 15115957,
+      "stored_bytes": 5243,
+      "brotli": false
+    },
+    {
+      "path": "skills/blender-core/scripts/bake_maps.py",
+      "bytes": 11253,
+      "sha256": "16b27115c8bb19f9d4b2162a67467df9b3f9f720dcc365497a7443be9cab5e0a",
+      "source": "embedded-skill-file",
+      "file_offset": 15128057,
+      "stored_bytes": 11253,
+      "brotli": false
+    },
+    {
+      "path": "skills/blender-core/scripts/make_lods.py",
+      "bytes": 3956,
+      "sha256": "61076e02df93cfa8126a54466540db5a87d763a9910c9e650d441608678c15de",
+      "source": "embedded-skill-file",
+      "file_offset": 15146376,
+      "stored_bytes": 3956,
+      "brotli": false
+    },
+    {
+      "path": "skills/blender-core/scripts/mesh_stats.py",
+      "bytes": 3920,
+      "sha256": "6f48790b87b90cd15d4c20e6884dcfedf9aa65292f4afcc7fad9fcf7eb8216bc",
+      "source": "embedded-skill-file",
+      "file_offset": 15150353,
+      "stored_bytes": 3920,
+      "brotli": false
+    },
+    {
+      "path": "skills/blender-core/scripts/bind_mesh.py",
+      "bytes": 4516,
+      "sha256": "1da27ab64d659ee624ca4682ecba508b85fc9b3be32726279c74a689520b12b5",
+      "source": "embedded-skill-file",
+      "file_offset": 15162159,
+      "stored_bytes": 4516,
+      "brotli": false
+    },
+    {
+      "path": "skills/blender-core/scripts/rig_check.py",
+      "bytes": 9583,
+      "sha256": "64de8edd97891c13a9b40d9111e71269358b342af458a35c47adf58b1287e552",
+      "source": "embedded-skill-file",
+      "file_offset": 15166695,
+      "stored_bytes": 9583,
+      "brotli": false
+    },
+    {
+      "path": "skills/blender-core/scripts/rigify_build.py",
+      "bytes": 7387,
+      "sha256": "66c242c512da7b10222feb859e11deb10a3c6273652eceb275357ccd7c8a6efc",
+      "source": "embedded-skill-file",
+      "file_offset": 15176301,
+      "stored_bytes": 7387,
+      "brotli": false
+    },
+    {
+      "path": "skills/blender-core/scripts/stress_poses.py",
+      "bytes": 5318,
+      "sha256": "71998a915aa95e20c20ab64bd6faff97e2bb95f8a7e7d7a832fa7973567b6bb8",
+      "source": "embedded-skill-file",
+      "file_offset": 15183711,
+      "stored_bytes": 5318,
+      "brotli": false
+    },
+    {
+      "path": "skills/roblox-brain/rb-luau-core/SKILL.md",
+      "bytes": 3201,
+      "sha256": "2095213d822d4d1e9e80f0c1cc78b1329a166ef27aa861ffd69b520efbc35706",
+      "source": "embedded-skill-manifest",
+      "file_offset": 14332645,
+      "stored_bytes": 3201,
+      "brotli": false
+    },
+    {
+      "path": "skills/roblox-brain/rb-luau-core/references/full.md",
+      "bytes": 31703,
+      "sha256": "9b94b5aed1eb83ea035b65781b3222cbe4ba1ae9397b37a5c069426661defb89",
+      "source": "embedded-skill-reference",
+      "file_offset": 14335846,
+      "stored_bytes": 31703,
+      "brotli": false
+    },
+    {
+      "path": "skills/roblox-brain/rb-luau-patterns/SKILL.md",
+      "bytes": 3078,
+      "sha256": "bd59a659b4bbf4e03be94da6931ec27bef1a40647ac07ba41ce4d809cbc6b867",
+      "source": "embedded-skill-manifest",
+      "file_offset": 14367565,
+      "stored_bytes": 3078,
+      "brotli": false
+    },
+    {
+      "path": "skills/roblox-brain/rb-luau-patterns/references/full.md",
+      "bytes": 24003,
+      "sha256": "37925c3a9ed2221a2d847251e3856da041bd43304e8cb6483ed1523dbfa553ff",
+      "source": "embedded-skill-reference",
+      "file_offset": 14370643,
+      "stored_bytes": 24003,
+      "brotli": false
+    },
+    {
+      "path": "skills/roblox-brain/rb-luau-types/SKILL.md",
+      "bytes": 3207,
+      "sha256": "095459dca4b971a0e715200b623c6a0d2dd7ecb14784be63f8f92776a1c70d9c",
+      "source": "embedded-skill-manifest",
+      "file_offset": 14394659,
+      "stored_bytes": 3207,
+      "brotli": false
+    },
+    {
+      "path": "skills/roblox-brain/rb-luau-types/references/full.md",
+      "bytes": 24356,
+      "sha256": "d106151c5fa1dc895faaa12de0a95f32b9f268a6f93879001ef1a7c66bb49fa9",
+      "source": "embedded-skill-reference",
+      "file_offset": 14397866,
+      "stored_bytes": 24356,
+      "brotli": false
+    },
+    {
+      "path": "skills/roblox-brain/rb-architecture/SKILL.md",
+      "bytes": 3163,
+      "sha256": "3862a3685efb6b9122809db972dc10374c1e29f0d1bc6807a10e29d45e10e0f8",
+      "source": "embedded-skill-manifest",
+      "file_offset": 14422237,
+      "stored_bytes": 3163,
+      "brotli": false
+    },
+    {
+      "path": "skills/roblox-brain/rb-architecture/references/full.md",
+      "bytes": 23644,
+      "sha256": "f85a8836f3406d36d51e76cf1b528093cd14745b9710f536e91d41632ed4b42a",
+      "source": "embedded-skill-reference",
+      "file_offset": 14425400,
+      "stored_bytes": 23644,
+      "brotli": false
+    },
+    {
+      "path": "skills/roblox-brain/rb-networking/SKILL.md",
+      "bytes": 3005,
+      "sha256": "f979e977a8a1e5cc97dc7dd591fc055ad910903c724b304ff00d8bab0f7c869b",
+      "source": "embedded-skill-manifest",
+      "file_offset": 14449057,
+      "stored_bytes": 3005,
+      "brotli": false
+    },
+    {
+      "path": "skills/roblox-brain/rb-networking/references/full.md",
+      "bytes": 39557,
+      "sha256": "a785ff167fde46e697a226f4819bb5f476f3c045094536bba25031a7c4a2e45e",
+      "source": "embedded-skill-reference",
+      "file_offset": 14452062,
+      "stored_bytes": 39557,
+      "brotli": false
+    },
+    {
+      "path": "skills/roblox-brain/rb-security/SKILL.md",
+      "bytes": 2778,
+      "sha256": "40d447e3c5f47aee929244be2c92b3302600bcc7f12721514681aa7043794412",
+      "source": "embedded-skill-manifest",
+      "file_offset": 14491630,
+      "stored_bytes": 2778,
+      "brotli": false
+    },
+    {
+      "path": "skills/roblox-brain/rb-security/references/full.md",
+      "bytes": 26128,
+      "sha256": "ddaa658e8eff466f18fa4f9afbfff6da4edeadaa4147ca09e092e47554a652bd",
+      "source": "embedded-skill-reference",
+      "file_offset": 14494408,
+      "stored_bytes": 26128,
+      "brotli": false
+    },
+    {
+      "path": "skills/roblox-brain/rb-data/SKILL.md",
+      "bytes": 2659,
+      "sha256": "2dda4a5c306a301397ce135dbee12a86cdc5c3491e8d4b56cf01d48de3a5fb12",
+      "source": "embedded-skill-manifest",
+      "file_offset": 14520543,
+      "stored_bytes": 2659,
+      "brotli": false
+    },
+    {
+      "path": "skills/roblox-brain/rb-data/references/full.md",
+      "bytes": 37924,
+      "sha256": "e279006bcabe27f0cb8a5c0e60944f3c9b756602a502933a2be6d866312039c7",
+      "source": "embedded-skill-reference",
+      "file_offset": 14523202,
+      "stored_bytes": 37924,
+      "brotli": false
+    },
+    {
+      "path": "skills/roblox-brain/rb-server-data/SKILL.md",
+      "bytes": 2971,
+      "sha256": "956fcede08b22d0e211717495f685bcaa6d6544416272f0835a2eef466f8cab0",
+      "source": "embedded-skill-manifest",
+      "file_offset": 14561140,
+      "stored_bytes": 2971,
+      "brotli": false
+    },
+    {
+      "path": "skills/roblox-brain/rb-server-data/references/full.md",
+      "bytes": 27600,
+      "sha256": "8a9ee98c5694047ce36594f55858f3a273f5a7684ca5f01688474df5955d6076",
+      "source": "embedded-skill-reference",
+      "file_offset": 14564111,
+      "stored_bytes": 27600,
+      "brotli": false
+    },
+    {
+      "path": "skills/roblox-brain/rb-performance/SKILL.md",
+      "bytes": 2993,
+      "sha256": "a72be1a41dbece63e2a9101d5b56b188b4ba2ab98ae6ed1dd4047b23877a7dcc",
+      "source": "embedded-skill-manifest",
+      "file_offset": 14591725,
+      "stored_bytes": 2993,
+      "brotli": false
+    },
+    {
+      "path": "skills/roblox-brain/rb-performance/references/full.md",
+      "bytes": 24405,
+      "sha256": "1328cd94c4fa48e7c082402d406ece5066df1406be5d3b677a52e1a9749a0d7e",
+      "source": "embedded-skill-reference",
+      "file_offset": 14594718,
+      "stored_bytes": 24405,
+      "brotli": false
+    },
+    {
+      "path": "skills/roblox-brain/rb-studio-mcp/SKILL.md",
+      "bytes": 3152,
+      "sha256": "6d94e867b63c342c4765a7a62e7c959c31e447048dbd8075e674ce80811b7349",
+      "source": "embedded-skill-manifest",
+      "file_offset": 14619136,
+      "stored_bytes": 3152,
+      "brotli": false
+    },
+    {
+      "path": "skills/roblox-brain/rb-studio-mcp/references/full.md",
+      "bytes": 34989,
+      "sha256": "bf37ef4646db80b160a405b95064ad68a0cc725cad78107ec6cc6dc1a3b7689b",
+      "source": "embedded-skill-reference",
+      "file_offset": 14622288,
+      "stored_bytes": 34989,
+      "brotli": false
+    },
+    {
+      "path": "skills/roblox-brain/rb-building/SKILL.md",
+      "bytes": 2715,
+      "sha256": "e4c7e9b511f82f5f9c0d501a3b4af2a8b5469156de35946ef59be4489f08101b",
+      "source": "embedded-skill-manifest",
+      "file_offset": 14657288,
+      "stored_bytes": 2715,
+      "brotli": false
+    },
+    {
+      "path": "skills/roblox-brain/rb-building/references/full.md",
+      "bytes": 30419,
+      "sha256": "167d26d369a91a513d41585786fa0f776b24b08d385bd31e705befad9b1f808b",
+      "source": "embedded-skill-reference",
+      "file_offset": 14660003,
+      "stored_bytes": 30419,
+      "brotli": false
+    },
+    {
+      "path": "skills/roblox-brain/rb-npc-ai/SKILL.md",
+      "bytes": 3115,
+      "sha256": "4cb0e5cc663a491c6eeb205aa5f6bd05da7327178e7385814e83aeb3cdce0c14",
+      "source": "embedded-skill-manifest",
+      "file_offset": 14690431,
+      "stored_bytes": 3115,
+      "brotli": false
+    },
+    {
+      "path": "skills/roblox-brain/rb-npc-ai/references/full.md",
+      "bytes": 21018,
+      "sha256": "5d72a068ff85f22faf086e6e4d19b532e5f82fe9a031b3e372fa0b9a51103646",
+      "source": "embedded-skill-reference",
+      "file_offset": 14693546,
+      "stored_bytes": 21018,
+      "brotli": false
+    },
+    {
+      "path": "skills/roblox-brain/rb-physics/SKILL.md",
+      "bytes": 3047,
+      "sha256": "9c1b05f63cc4908b7083c24677e53731012e9cd9dbb95a31a0c4061b2321ec9f",
+      "source": "embedded-skill-manifest",
+      "file_offset": 14714574,
+      "stored_bytes": 3047,
+      "brotli": false
+    },
+    {
+      "path": "skills/roblox-brain/rb-physics/references/full.md",
+      "bytes": 28673,
+      "sha256": "45b20b3da5266ce7a1fde8f411585b7a94067b7cc3e318eb473a3078645a5599",
+      "source": "embedded-skill-reference",
+      "file_offset": 14717621,
+      "stored_bytes": 28673,
+      "brotli": false
+    },
+    {
+      "path": "skills/roblox-brain/rb-input/SKILL.md",
+      "bytes": 2569,
+      "sha256": "6453e36ae84018a1fb218c53388c88aaca77556b5500ecdfc4ef5da153277198",
+      "source": "embedded-skill-manifest",
+      "file_offset": 14746302,
+      "stored_bytes": 2569,
+      "brotli": false
+    },
+    {
+      "path": "skills/roblox-brain/rb-input/references/full.md",
+      "bytes": 39318,
+      "sha256": "ce861e3e4925411dc473a6672a6be4058264aa28cbabb3ae7f4cceda45c51f12",
+      "source": "embedded-skill-reference",
+      "file_offset": 14748871,
+      "stored_bytes": 39318,
+      "brotli": false
+    },
+    {
+      "path": "skills/roblox-brain/rb-camera/SKILL.md",
+      "bytes": 3161,
+      "sha256": "ab05edd153bc7a932f9d4b57448b76842cc0ecdd38bc313cb40fb67bfb7108ad",
+      "source": "embedded-skill-manifest",
+      "file_offset": 14788198,
+      "stored_bytes": 3161,
+      "brotli": false
+    },
+    {
+      "path": "skills/roblox-brain/rb-camera/references/full.md",
+      "bytes": 22570,
+      "sha256": "3283aef817ae8828267c56264b1cb352e2a923fae13ccfb8299eaacaefe331f6",
+      "source": "embedded-skill-reference",
+      "file_offset": 14791359,
+      "stored_bytes": 22570,
+      "brotli": false
+    },
+    {
+      "path": "skills/roblox-brain/rb-lighting/SKILL.md",
+      "bytes": 3173,
+      "sha256": "48fb09d2de4a0c30902d41be79eb657c3b5788a3d36c862e11a2c76e382e9e91",
+      "source": "embedded-skill-manifest",
+      "file_offset": 14813940,
+      "stored_bytes": 3173,
+      "brotli": false
+    },
+    {
+      "path": "skills/roblox-brain/rb-lighting/references/full.md",
+      "bytes": 8679,
+      "sha256": "9ff0df34d539f78f3d6c54d2265a89124620df3df87b91759c650da10c600222",
+      "source": "embedded-skill-reference",
+      "file_offset": 14817113,
+      "stored_bytes": 8679,
+      "brotli": false
+    },
+    {
+      "path": "skills/roblox-brain/rb-audio/SKILL.md",
+      "bytes": 2959,
+      "sha256": "2cbd57427db78e0fe04d18f05f7c03c9a0b13932ddc91e4ffe739d322cb1f30d",
+      "source": "embedded-skill-manifest",
+      "file_offset": 14825800,
+      "stored_bytes": 2959,
+      "brotli": false
+    },
+    {
+      "path": "skills/roblox-brain/rb-audio/references/full.md",
+      "bytes": 11098,
+      "sha256": "e9ae8fe88380a9968ce73df402cb115483a909c90f270227df3f0bcd93db6e77",
+      "source": "embedded-skill-reference",
+      "file_offset": 14828759,
+      "stored_bytes": 11098,
+      "brotli": false
+    },
+    {
+      "path": "skills/roblox-brain/rb-animation-vfx/SKILL.md",
+      "bytes": 2614,
+      "sha256": "06e11bb4000fba715000ef0605bf2a8b26a1c3f3673ff54cb7043799d78cfe30",
+      "source": "embedded-skill-manifest",
+      "file_offset": 14839873,
+      "stored_bytes": 2614,
+      "brotli": false
+    },
+    {
+      "path": "skills/roblox-brain/rb-animation-vfx/references/full.md",
+      "bytes": 17966,
+      "sha256": "e700f58fbe4689501e0217dba2cf7e76b899f6644b4fad007e83e8a0a63dea0b",
+      "source": "embedded-skill-reference",
+      "file_offset": 14842487,
+      "stored_bytes": 17966,
+      "brotli": false
+    },
+    {
+      "path": "skills/roblox-brain/rb-monetization/SKILL.md",
+      "bytes": 2483,
+      "sha256": "3fe0872834ce39b8b0dd206b4c309d9b24906c6d133b36fd4f4f99c13cf3d9e4",
+      "source": "embedded-skill-manifest",
+      "file_offset": 14860468,
+      "stored_bytes": 2483,
+      "brotli": false
+    },
+    {
+      "path": "skills/roblox-brain/rb-monetization/references/full.md",
+      "bytes": 20713,
+      "sha256": "2d94d2c63706ec49bf3a9ddb7544e6ffb2749e04563b7d70e41243886b1af998",
+      "source": "embedded-skill-reference",
+      "file_offset": 14862951,
+      "stored_bytes": 20713,
+      "brotli": false
+    },
+    {
+      "path": "skills/roblox-brain/rb-game-design/SKILL.md",
+      "bytes": 2670,
+      "sha256": "9621dd6bdf2740ddb1baebf872b107607259d8f3d13becc4c3ceec7898e82168",
+      "source": "embedded-skill-manifest",
+      "file_offset": 14883678,
+      "stored_bytes": 2670,
+      "brotli": false
+    },
+    {
+      "path": "skills/roblox-brain/rb-game-design/references/full.md",
+      "bytes": 45320,
+      "sha256": "e020c42e6656849839aeec6d58106e25241f73c0e75b00b49a7b89bece7beec8",
+      "source": "embedded-skill-reference",
+      "file_offset": 14886348,
+      "stored_bytes": 45320,
+      "brotli": false
+    },
+    {
+      "path": "skills/roblox-brain/rb-player-psychology/SKILL.md",
+      "bytes": 2822,
+      "sha256": "f5a07df7fb837d561e4a9bb8fe3b8cdc637eb7a470906182c9892e6c94b3dc21",
+      "source": "embedded-skill-manifest",
+      "file_offset": 14931688,
+      "stored_bytes": 2822,
+      "brotli": false
+    },
+    {
+      "path": "skills/roblox-brain/rb-player-psychology/references/full.md",
+      "bytes": 16651,
+      "sha256": "396a09a92a21d07a2a39ca71eeaecee02a383e49116c8661a74dda67aec883e2",
+      "source": "embedded-skill-reference",
+      "file_offset": 14934510,
+      "stored_bytes": 16651,
+      "brotli": false
+    },
+    {
+      "path": "skills/roblox-brain/rb-analytics/SKILL.md",
+      "bytes": 2615,
+      "sha256": "feba2c7a4e56b7cd6b83ade14d2a1bd53dfcdf784a7cda7304e6b81a43d39103",
+      "source": "embedded-skill-manifest",
+      "file_offset": 14951173,
+      "stored_bytes": 2615,
+      "brotli": false
+    },
+    {
+      "path": "skills/roblox-brain/rb-analytics/references/full.md",
+      "bytes": 23949,
+      "sha256": "cad0123d820a33d4e06f4a7e2de31dc732f5a1bb28115c4b11df114f41b4f2d8",
+      "source": "embedded-skill-reference",
+      "file_offset": 14953788,
+      "stored_bytes": 23949,
+      "brotli": false
+    },
+    {
+      "path": "skills/roblox-brain/rb-localization/SKILL.md",
+      "bytes": 3267,
+      "sha256": "6b7ae9958b2d15b6a8a4dad5ffc7b0fe8f54769d09f394c266bb8d7b20d69112",
+      "source": "embedded-skill-manifest",
+      "file_offset": 14977752,
+      "stored_bytes": 3267,
+      "brotli": false
+    },
+    {
+      "path": "skills/roblox-brain/rb-localization/references/full.md",
+      "bytes": 6998,
+      "sha256": "aaaddacb3dc032a7c47a4d261a9611632c2a82050d66ecc0488989cf33c0ac3d",
+      "source": "embedded-skill-reference",
+      "file_offset": 14981019,
+      "stored_bytes": 6998,
+      "brotli": false
+    },
+    {
+      "path": "skills/roblox-brain/rb-publish-checklist/SKILL.md",
+      "bytes": 2897,
+      "sha256": "c28cf1565bfe124e1b7a6a608a8541ed7b3707300131890946bf3b1ba3ca3e96",
+      "source": "embedded-skill-manifest",
+      "file_offset": 14988037,
+      "stored_bytes": 2897,
+      "brotli": false
+    },
+    {
+      "path": "skills/roblox-brain/rb-publish-checklist/references/full.md",
+      "bytes": 10262,
+      "sha256": "bd434e946a77a148517693a550988968ba040ced3a58c9b381a8dd79564258a1",
+      "source": "embedded-skill-reference",
+      "file_offset": 14990934,
+      "stored_bytes": 10262,
+      "brotli": false
+    },
+    {
+      "path": "skills/blender-core/SKILL.md",
+      "bytes": 8850,
+      "sha256": "e88edaae28c071e4b48cadb03d4c5f16da527973d802352c62ed18d8f6d1b6ae",
+      "source": "embedded-skill-manifest",
+      "file_offset": 15002364,
+      "stored_bytes": 8850,
+      "brotli": false
+    },
+    {
+      "path": "skills/nuansakits/scripting/SKILL.md",
+      "bytes": 5439,
+      "sha256": "935600c6bf1b1fb492c1d364a8fb8226a8effc73a4be0c03658af79a8f0e6ae9",
+      "source": "embedded-skill-manifest",
+      "file_offset": 15189669,
+      "stored_bytes": 5439,
+      "brotli": false
+    },
+    {
+      "path": "skills/nuansakits/performance/SKILL.md",
+      "bytes": 4897,
+      "sha256": "0a02983027401f350364ea3601ef957d7b086e0973726ae339b39d9c7c2bb516",
+      "source": "embedded-skill-manifest",
+      "file_offset": 15195119,
+      "stored_bytes": 4897,
+      "brotli": false
+    },
+    {
+      "path": "skills/nuansakits/security/SKILL.md",
+      "bytes": 2809,
+      "sha256": "2aa4f4efbf55bbd3ef126519e1ccef87c01468a01f61ba4a339eef5b59829e50",
+      "source": "embedded-skill-manifest",
+      "file_offset": 15200016,
+      "stored_bytes": 2809,
+      "brotli": false
+    },
+    {
+      "path": "skills/nuansakits/datastore/SKILL.md",
+      "bytes": 4247,
+      "sha256": "5b202c0b7b0580de729ee1946a00c92cccdb5909f681343e197df31773d7715d",
+      "source": "embedded-skill-manifest",
+      "file_offset": 15202834,
+      "stored_bytes": 4247,
+      "brotli": false
+    },
+    {
+      "path": "skills/nuansakits/ui/SKILL.md",
+      "bytes": 6250,
+      "sha256": "dec6d67ba98119ca2a74b2b7be1110d34989fe7463edc0f8219591a34514d7ad",
+      "source": "embedded-skill-manifest",
+      "file_offset": 15207083,
+      "stored_bytes": 6250,
+      "brotli": false
+    },
+    {
+      "path": "skills/nuansakits/debugging/SKILL.md",
+      "bytes": 2583,
+      "sha256": "87544f4583cc2764273fb12fd9c8f30afb5426db066ba931d73528a8cecfd65f",
+      "source": "embedded-skill-manifest",
+      "file_offset": 15213342,
+      "stored_bytes": 2583,
+      "brotli": false
+    },
+    {
+      "path": "skills/nuansakits/building/SKILL.md",
+      "bytes": 2443,
+      "sha256": "e1742e01821fbf9780b82873fb90db357ec26256700e0776c3f49961d8e75f34",
+      "source": "embedded-skill-manifest",
+      "file_offset": 15215933,
+      "stored_bytes": 2443,
+      "brotli": false
+    },
+    {
+      "path": "skills/nuansakits/modeling/SKILL.md",
+      "bytes": 5528,
+      "sha256": "319cf43497aa572ddd5657b11495f33aa9c7f51a88a98062260fc65d94c8a37b",
+      "source": "embedded-skill-manifest",
+      "file_offset": 15218384,
+      "stored_bytes": 5528,
+      "brotli": false
+    },
+    {
+      "path": "skills/nuansakits/build-quality/SKILL.md",
+      "bytes": 8684,
+      "sha256": "5fe665a9108a68ebbbed83c2bc200fb294a0d5a60008b7f3fcc36301fb26e0e4",
+      "source": "embedded-skill-manifest",
+      "file_offset": 15223925,
+      "stored_bytes": 8684,
+      "brotli": false
+    },
+    {
+      "path": "skills/nuansakits/asset-safety/SKILL.md",
+      "bytes": 5018,
+      "sha256": "acf280225f11508183e260f8822c332eb2d447c28b2a5c51888cdf8e48fa0cd8",
+      "source": "embedded-skill-manifest",
+      "file_offset": 15232621,
+      "stored_bytes": 5018,
+      "brotli": false
+    },
+    {
+      "path": "skills/nuansakits/vfx/SKILL.md",
+      "bytes": 4145,
+      "sha256": "67a54af95a789d4203e4e63db365fa4159d646209ead2a78b7a5df6ed6d79745",
+      "source": "embedded-skill-manifest",
+      "file_offset": 15237639,
+      "stored_bytes": 4145,
+      "brotli": false
+    },
+    {
+      "path": "skills/nuansakits/animation/SKILL.md",
+      "bytes": 5209,
+      "sha256": "2555f76c722be11dbb0aab71dfc1d648dd0463278256ab70f8f9f95fe56ab485",
+      "source": "embedded-skill-manifest",
+      "file_offset": 15241784,
+      "stored_bytes": 5209,
+      "brotli": false
+    },
+    {
+      "path": "skills/nuansakits/icons/SKILL.md",
+      "bytes": 6775,
+      "sha256": "285b582bf9773f3af576de7d77ff5d8722b2c993d2e1ca3c1a6a085b9c71298b",
+      "source": "embedded-skill-manifest",
+      "file_offset": 15246993,
+      "stored_bytes": 6775,
+      "brotli": false
+    },
+    {
+      "path": "skills/nuansakits/claude-design/SKILL.md",
+      "bytes": 6071,
+      "sha256": "c842a19f18ba2febb36e406d3523a6dd3a0a8f459761e098f56532a5cedcd64d",
+      "source": "embedded-skill-manifest",
+      "file_offset": 15253781,
+      "stored_bytes": 6071,
+      "brotli": false
+    },
+    {
+      "path": "skills/nuansakits/monetization/SKILL.md",
+      "bytes": 2631,
+      "sha256": "10fe01e0252835ef882e73bd07cf4e84039a49598193a24458283f53b2de8952",
+      "source": "embedded-skill-manifest",
+      "file_offset": 15259864,
+      "stored_bytes": 2631,
+      "brotli": false
+    },
+    {
+      "path": "skills/nuansakits/compliance/SKILL.md",
+      "bytes": 11571,
+      "sha256": "d7249afe86ea63a1ecc80a8303523085127a43a02c3c16e49d54d8ee6186034c",
+      "source": "embedded-skill-manifest",
+      "file_offset": 15262505,
+      "stored_bytes": 11571,
+      "brotli": false
+    },
+    {
+      "path": "skills/nuansakits/review/SKILL.md",
+      "bytes": 4739,
+      "sha256": "917b248ac6f786c0e13534c6cc499f8a86019b42d58d46ed0a007f3b2a460e29",
+      "source": "embedded-skill-manifest",
+      "file_offset": 15274082,
+      "stored_bytes": 4739,
+      "brotli": false
+    },
+    {
+      "path": "skills/nuansakits/advisor/SKILL.md",
+      "bytes": 4814,
+      "sha256": "85c87909dd89aeb7333523baf8039cb633f17a7d3b78f6765fbf3a0b166fc146",
+      "source": "embedded-skill-manifest",
+      "file_offset": 15278828,
+      "stored_bytes": 4814,
+      "brotli": false
+    },
+    {
+      "path": "skills/nuansakits/advisor-audit/SKILL.md",
+      "bytes": 2842,
+      "sha256": "4053b7f785b826864b5ae2f08d621bf9271d6c845c6850112c1f12bb6b335a06",
+      "source": "embedded-skill-manifest",
+      "file_offset": 15283655,
+      "stored_bytes": 2842,
+      "brotli": false
+    },
+    {
+      "path": "skills/nuansakits/advisor-board/SKILL.md",
+      "bytes": 3662,
+      "sha256": "8d758007316719d6b73344941b9540e329301548b83e5fec9112357b277e4f04",
+      "source": "embedded-skill-manifest",
+      "file_offset": 15286510,
+      "stored_bytes": 3662,
+      "brotli": false
+    },
+    {
+      "path": "skills/nuansakits/advisor-market/SKILL.md",
+      "bytes": 2162,
+      "sha256": "75db81212a18c0998f59c96a7dce6bfec675af48c3f34dea7471fe288b977876",
+      "source": "embedded-skill-manifest",
+      "file_offset": 15290186,
+      "stored_bytes": 2162,
+      "brotli": false
+    },
+    {
+      "path": "skills/nuansakits/advisor-players/SKILL.md",
+      "bytes": 3096,
+      "sha256": "e2e4b310b33ee4066941ec7fd4579e902db842f19d745ba6a60fbdd0c7bb8228",
+      "source": "embedded-skill-manifest",
+      "file_offset": 15292363,
+      "stored_bytes": 3096,
+      "brotli": false
+    },
+    {
+      "path": "skills/nuansakits/advisor-economy/SKILL.md",
+      "bytes": 3128,
+      "sha256": "0cf1130b908e287f56a2ad3e6a4258f30c4f9ba890a6e17ba004aa6c8a30c9b4",
+      "source": "embedded-skill-manifest",
+      "file_offset": 15295474,
+      "stored_bytes": 3128,
+      "brotli": false
+    },
+    {
+      "path": "skills/nuansakits/advisor-launch/SKILL.md",
+      "bytes": 2760,
+      "sha256": "f6d578fd750098bd026215b569acf6077496ba95d60df9693b634aa8efb21ac9",
+      "source": "embedded-skill-manifest",
+      "file_offset": 15298616,
+      "stored_bytes": 2760,
+      "brotli": false
+    },
+    {
+      "path": "skills/nuansakits/advisor-plan/SKILL.md",
+      "bytes": 2583,
+      "sha256": "b654be74b0745557ef544889b5fed3e457a629f7432a9ba5c2e1e953b2e44e3c",
+      "source": "embedded-skill-manifest",
+      "file_offset": 15301388,
+      "stored_bytes": 2583,
+      "brotli": false
+    },
+    {
+      "path": "rigs/R15.json",
+      "bytes": 4767,
+      "sha256": "22329acc92f856bf37451792ba13c2547500bb74afcac22349209af0f6d8842c",
+      "source": "embedded-rig",
+      "file_offset": 14267971,
+      "stored_bytes": 4767,
+      "brotli": false
+    },
+    {
+      "path": "rigs/R6.json",
+      "bytes": 1793,
+      "sha256": "559ff6a70fca6fe96bbffb6ab76a9046e016f06fd6f44231a0c135f476b7a07a",
+      "source": "embedded-rig",
+      "file_offset": 14272740,
+      "stored_bytes": 1793,
+      "brotli": false
+    },
+    {
+      "path": "bridge/nk-convert.js",
+      "bytes": 16103,
+      "sha256": "68b5c7e7436e0858f353a70f47e4bb70309b88efefcb44121ec09686b8b45d9d",
+      "source": "embedded-js-template",
+      "file_offset": 15323805,
+      "stored_bytes": 16103,
+      "brotli": false,
+      "note": "ESM with top-level await; validated via AsyncFunction compile"
+    },
+    {
+      "path": "bridge/nk-hook.js",
+      "bytes": 1884,
+      "sha256": "e52043c395c19e87d5de9cef264ef1b036bd361de63757aace66095fa242d841",
+      "source": "embedded-js-template",
+      "file_offset": 15340391,
+      "stored_bytes": 1884,
+      "brotli": false,
+      "note": "script; validated via vm.Script"
+    },
+    {
+      "path": "html/return-to-app.html",
+      "bytes": 434,
+      "sha256": "8c0806c0d059fd1bdafa19147bd7f855c0d93eaa5c64a4fb77416221ab89bf8a",
+      "source": "embedded-html-constant",
+      "file_offset": 15306912,
+      "stored_bytes": 434,
+      "brotli": false
+    },
+    {
+      "path": "prompts/bridge-rig.luau",
+      "bytes": 20822,
+      "sha256": "824c6b6c7a7aad52f148d35462c76f02ba7d74fc3e703d708fbd2af330bdab9f",
+      "source": "embedded-luau-script",
+      "file_offset": 11953417,
+      "stored_bytes": 20822,
+      "brotli": false,
+      "note": "exact NUL-terminated string; source path src\\checkpoint.rs"
+    }
+  ]
+}

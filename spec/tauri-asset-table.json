@@ -1,0 +1,378 @@
+[
+ {
+  "tableVa": "0x140d99398",
+  "path": "/updates/0223-skill-import.webp",
+  "packedLen": 78644,
+  "dataOff": 11995807,
+  "brotli": 82566,
+  "head": "RIFF~B\u0001\u0000WEBPVP8X \u0000\u0000\u0000 \u0000\u0000\u0000\u001f\b\u0000W\u0006\u0000ICCPÈ\u0001\u0000\u0000\u0000\u0000\u0001È\u0000\u0000\u0000\u0000\u00040\u0000\u0000mntrRGB XYZ \u0007à\u0000\u0001\u0000\u0001\u0000\u0000"
+ },
+ {
+  "tableVa": "0x140d993b8",
+  "path": "/assets/nuansakits-mark-CU3AFxKx.png",
+  "packedLen": 193088,
+  "dataOff": 12074487,
+  "brotli": 193083,
+  "head": "PNG  \u001a \u0000\u0000\u0000 IHDR\u0000\u0000\u0002\u0000\u0000\u0000\u0002\u0000\b\u0006\u0000\u0000\u0000ôxÔú\u0000\u0000\u0001\biCCPICC Profile\u0000\u0000xc``<Á\u0000\u0004,\u0006\f\f¹y%"
+ },
+ {
+  "tableVa": "0x140d993d8",
+  "path": "/updates/0234-voice.webp",
+  "packedLen": 41736,
+  "dataOff": 12267599,
+  "brotli": 42504,
+  "head": "RIFF\u0000¦\u0000\u0000WEBPVP8X \u0000\u0000\u0000 \u0000\u0000\u0000\u000b\u0006\u0000§\u0002\u0000ICCPÈ\u0001\u0000\u0000\u0000\u0000\u0001È\u0000\u0000\u0000\u0000\u00040\u0000\u0000mntrRGB XYZ \u0007à\u0000\u0001\u0000\u0001\u0000\u0000"
+ },
+ {
+  "tableVa": "0x140d993f8",
+  "path": "/assets/index-DnG6UmNa.css",
+  "packedLen": 14690,
+  "dataOff": 12309361,
+  "brotli": 80199,
+  "head": ":root{--font-ui:\"Segoe UI Variable Text\", \"Segoe UI Variable\", \"Segoe "
+ },
+ {
+  "tableVa": "0x140d99418",
+  "path": "/assets/webview-B2UfkkNv.js",
+  "packedLen": 996,
+  "dataOff": 12324078,
+  "brotli": 3223,
+  "head": "import{a as e,c as t,d as n,f as r,i,l as a,n as o,o as s,r as c,s as "
+ },
+ {
+  "tableVa": "0x140d99438",
+  "path": "/updates/0229-credits.webp",
+  "packedLen": 82725,
+  "dataOff": 12325100,
+  "brotli": 85688,
+  "head": "RIFF°N\u0001\u0000WEBPVP8X \u0000\u0000\u0000 \u0000\u0000\u0000ß\u0006\u0000W\u0006\u0000ICCPÈ\u0001\u0000\u0000\u0000\u0000\u0001È\u0000\u0000\u0000\u0000\u00040\u0000\u0000mntrRGB XYZ \u0007à\u0000\u0001\u0000\u0001\u0000\u0000"
+ },
+ {
+  "tableVa": "0x140d99458",
+  "path": "/updates/0200-main.webp",
+  "packedLen": 148427,
+  "dataOff": 12407848,
+  "brotli": 154050,
+  "head": "RIFFºY\u0002\u0000WEBPVP8X \u0000\u0000\u0000 \u0000\u0000\u0000?\u000b\u0000\u0007\u0007\u0000ICCPÈ\u0001\u0000\u0000\u0000\u0000\u0001È\u0000\u0000\u0000\u0000\u00040\u0000\u0000mntrRGB XYZ \u0007à\u0000\u0001\u0000\u0001\u0000\u0000"
+ },
+ {
+  "tableVa": "0x140d99478",
+  "path": "/updates/0215-setup.webp",
+  "packedLen": 88518,
+  "dataOff": 12556299,
+  "brotli": 91330,
+  "head": "RIFFºd\u0001\u0000WEBPVP8X \u0000\u0000\u0000 \u0000\u0000\u0000ß\u0006\u0000W\u0006\u0000ICCPÈ\u0001\u0000\u0000\u0000\u0000\u0001È\u0000\u0000\u0000\u0000\u00040\u0000\u0000mntrRGB XYZ \u0007à\u0000\u0001\u0000\u0001\u0000\u0000"
+ },
+ {
+  "tableVa": "0x140d99498",
+  "path": "/updates/0231-topup.webp",
+  "packedLen": 79284,
+  "dataOff": 12644841,
+  "brotli": 82054,
+  "head": "RIFF~@\u0001\u0000WEBPVP8X \u0000\u0000\u0000 \u0000\u0000\u0000ß\u0006\u0000W\u0006\u0000ICCPÈ\u0001\u0000\u0000\u0000\u0000\u0001È\u0000\u0000\u0000\u0000\u00040\u0000\u0000mntrRGB XYZ \u0007à\u0000\u0001\u0000\u0001\u0000\u0000"
+ },
+ {
+  "tableVa": "0x140d994b8",
+  "path": "/updates/0209-memory.webp",
+  "packedLen": 121089,
+  "dataOff": 12724150,
+  "brotli": 123830,
+  "head": "RIFF®ã\u0001\u0000WEBPVP8X \u0000\u0000\u0000 \u0000\u0000\u0000ß\u0006\u0000W\u0006\u0000ICCPÈ\u0001\u0000\u0000\u0000\u0000\u0001È\u0000\u0000\u0000\u0000\u00040\u0000\u0000mntrRGB XYZ \u0007à\u0000\u0001\u0000\u0001\u0000\u0000"
+ },
+ {
+  "tableVa": "0x140d994d8",
+  "path": "/updates/0219-animations.webp",
+  "packedLen": 57759,
+  "dataOff": 12845268,
+  "brotli": 58366,
+  "head": "RIFFöã\u0000\u0000WEBPVP8X \u0000\u0000\u0000 \u0000\u0000\u0000o\u0003\u0000Ã\u0003\u0000ICCPÈ\u0001\u0000\u0000\u0000\u0000\u0001È\u0000\u0000\u0000\u0000\u00040\u0000\u0000mntrRGB XYZ \u0007à\u0000\u0001\u0000\u0001\u0000\u0000"
+ },
+ {
+  "tableVa": "0x140d994f8",
+  "path": "/updates/0216-remote.webp",
+  "packedLen": 63854,
+  "dataOff": 12903052,
+  "brotli": 67178,
+  "head": "RIFFb\u0006\u0001\u0000WEBPVP8X \u0000\u0000\u0000 \u0000\u0000\u0000ß\u0006\u0000W\u0006\u0000ICCPÈ\u0001\u0000\u0000\u0000\u0000\u0001È\u0000\u0000\u0000\u0000\u00040\u0000\u0000mntrRGB XYZ \u0007à\u0000\u0001\u0000\u0001\u0000\u0000"
+ },
+ {
+  "tableVa": "0x140d99518",
+  "path": "/updates/0206-icons.webp",
+  "packedLen": 161289,
+  "dataOff": 12966930,
+  "brotli": 166148,
+  "head": "RIFFü\u0002\u0000WEBPVP8X \u0000\u0000\u0000 \u0000\u0000\u0000?\u000b\u0000\u0007\u0007\u0000ICCPÈ\u0001\u0000\u0000\u0000\u0000\u0001È\u0000\u0000\u0000\u0000\u00040\u0000\u0000mntrRGB XYZ \u0007à\u0000\u0001\u0000\u0001\u0000\u0000"
+ },
+ {
+  "tableVa": "0x140d99538",
+  "path": "/assets/index-By9nNiUQ.js",
+  "packedLen": 347726,
+  "dataOff": 13128244,
+  "brotli": 1379703,
+  "head": "var e=Object.create,t=Object.defineProperty,n=Object.getOwnPropertyDes"
+ },
+ {
+  "tableVa": "0x140d99558",
+  "path": "/index.html",
+  "packedLen": 225,
+  "dataOff": 13475981,
+  "brotli": 490,
+  "head": "<!doctype html> <html lang=\"en\" data-theme=\"dark\" data-accent=\"iris\"> "
+ },
+ {
+  "tableVa": "0x140d99578",
+  "path": "/assets/nuansakits-full-HUw2VXAg.png",
+  "packedLen": 552681,
+  "dataOff": 13476242,
+  "brotli": 552676,
+  "head": "PNG  \u001a \u0000\u0000\u0000 IHDR\u0000\u0000\u0003\u0000\u0000\u0003\b\u0006\u0000\u0000\u0000ùNÿ;\u0000\u0000\u0001\biCCPICC Profile\u0000\u0000xc``<Á\u0000\u0004,\u0006\f\f¹y%"
+ },
+ {
+  "tableVa": "0x140d99598",
+  "path": "/updates/0232-blender-mcp.webp",
+  "packedLen": 89088,
+  "dataOff": 14028953,
+  "brotli": 92122,
+  "head": "RIFFÒg\u0001\u0000WEBPVP8X \u0000\u0000\u0000 \u0000\u0000\u0000ß\u0006\u0000W\u0006\u0000ICCPÈ\u0001\u0000\u0000\u0000\u0000\u0001È\u0000\u0000\u0000\u0000\u00040\u0000\u0000mntrRGB XYZ \u0007à\u0000\u0001\u0000\u0001\u0000\u0000"
+ },
+ {
+  "tableVa": "0x140d995b8",
+  "path": "/updates/0235-microphone.webp",
+  "packedLen": 49935,
+  "dataOff": 14118070,
+  "brotli": 51380,
+  "head": "RIFF¬È\u0000\u0000WEBPVP8X \u0000\u0000\u0000 \u0000\u0000\u0000ß\u0006\u0000G\u0003\u0000ICCPÈ\u0001\u0000\u0000\u0000\u0000\u0001È\u0000\u0000\u0000\u0000\u00040\u0000\u0000mntrRGB XYZ \u0007à\u0000\u0001\u0000\u0001\u0000\u0000"
+ },
+ {
+  "tableVa": "0x140d995d8",
+  "path": "/updates/0217-agents.webp",
+  "packedLen": 87480,
+  "dataOff": 14168030,
+  "brotli": 90312,
+  "head": "RIFFÀ`\u0001\u0000WEBPVP8X \u0000\u0000\u0000 \u0000\u0000\u0000ß\u0006\u0000W\u0006\u0000ICCPÈ\u0001\u0000\u0000\u0000\u0000\u0001È\u0000\u0000\u0000\u0000\u00040\u0000\u0000mntrRGB XYZ \u0007à\u0000\u0001\u0000\u0001\u0000\u0000"
+ },
+ {
+  "tableVa": "0x140e58560",
+  "path": "references/api-changes-5x.md",
+  "packedLen": 9347,
+  "dataOff": 15011242,
+  "brotli": null,
+  "head": "2320627079206d6967726174696f6e3a"
+ },
+ {
+  "tableVa": "0x140e58580",
+  "path": "references/bpy-patterns.md",
+  "packedLen": 7793,
+  "dataOff": 15020615,
+  "brotli": null,
+  "head": "2320627079207061747465726e732028"
+ },
+ {
+  "tableVa": "0x140e585a0",
+  "path": "scripts/_bpyx.py",
+  "packedLen": 4524,
+  "dataOff": 15028424,
+  "brotli": null,
+  "head": "2222225f62707978202d2074696e7920"
+ },
+ {
+  "tableVa": "0x140e585c0",
+  "path": "scripts/env_report.py",
+  "packedLen": 2015,
+  "dataOff": 15032969,
+  "brotli": null,
+  "head": "2222225265706f727420426c656e6465"
+ },
+ {
+  "tableVa": "0x140e585e0",
+  "path": "scripts/run_in_blender.py",
+  "packedLen": 3292,
+  "dataOff": 15035009,
+  "brotli": null,
+  "head": "23212f7573722f62696e2f656e762070"
+ },
+ {
+  "tableVa": "0x140e60688",
+  "path": "scripts/_bpyx.py",
+  "packedLen": 4524,
+  "dataOff": 15028424,
+  "brotli": null,
+  "head": "2222225f62707978202d2074696e7920"
+ },
+ {
+  "tableVa": "0x140e606a8",
+  "path": "scripts/qa_check.py",
+  "packedLen": 20244,
+  "dataOff": 15044658,
+  "brotli": null,
+  "head": "2222224d6573682f6173736574205141"
+ },
+ {
+  "tableVa": "0x140e606c8",
+  "path": "scripts/review_shots.py",
+  "packedLen": 6443,
+  "dataOff": 15064925,
+  "brotli": null,
+  "head": "22222252656e6465722061206d756c74"
+ },
+ {
+  "tableVa": "0x140e676f8",
+  "path": "references/godot-web.md",
+  "packedLen": 3025,
+  "dataOff": 15077873,
+  "brotli": null,
+  "head": "2320476f646f7420342e7820616e6420"
+ },
+ {
+  "tableVa": "0x140e67718",
+  "path": "references/roblox.md",
+  "packedLen": 4001,
+  "dataOff": 15080918,
+  "brotli": null,
+  "head": "2320526f626c6f78202843726561746f"
+ },
+ {
+  "tableVa": "0x140e67738",
+  "path": "references/unity.md",
+  "packedLen": 2357,
+  "dataOff": 15084938,
+  "brotli": null,
+  "head": "2320556e697479202832303232204c54"
+ },
+ {
+  "tableVa": "0x140e67758",
+  "path": "references/unreal.md",
+  "packedLen": 3200,
+  "dataOff": 15087315,
+  "brotli": null,
+  "head": "2320556e7265616c20456e67696e6520"
+ },
+ {
+  "tableVa": "0x140e67778",
+  "path": "scripts/_bpyx.py",
+  "packedLen": 4524,
+  "dataOff": 15028424,
+  "brotli": null,
+  "head": "2222225f62707978202d2074696e7920"
+ },
+ {
+  "tableVa": "0x140e67798",
+  "path": "scripts/export_asset.py",
+  "packedLen": 9611,
+  "dataOff": 15090538,
+  "brotli": null,
+  "head": "2222224578706f7274206f626a656374"
+ },
+ {
+  "tableVa": "0x140e6c930",
+  "path": "scripts/_bpyx.py",
+  "packedLen": 4524,
+  "dataOff": 15028424,
+  "brotli": null,
+  "head": "2222225f62707978202d2074696e7920"
+ },
+ {
+  "tableVa": "0x140e6c950",
+  "path": "scripts/auto_retopo.py",
+  "packedLen": 4594,
+  "dataOff": 15106628,
+  "brotli": null,
+  "head": "2222224d616b652061206c6f772d706f"
+ },
+ {
+  "tableVa": "0x140e6c970",
+  "path": "scripts/texel_density.py",
+  "packedLen": 4693,
+  "dataOff": 15111246,
+  "brotli": null,
+  "head": "2222224d6561737572652028616e6420"
+ },
+ {
+  "tableVa": "0x140e6c990",
+  "path": "scripts/uv_pack.py",
+  "packedLen": 5243,
+  "dataOff": 15115957,
+  "brotli": null,
+  "head": "222222556e77726170202b207061636b"
+ },
+ {
+  "tableVa": "0x140e70ff0",
+  "path": "scripts/_bpyx.py",
+  "packedLen": 4524,
+  "dataOff": 15028424,
+  "brotli": null,
+  "head": "2222225f62707978202d2074696e7920"
+ },
+ {
+  "tableVa": "0x140e71010",
+  "path": "scripts/bake_maps.py",
+  "packedLen": 11253,
+  "dataOff": 15128057,
+  "brotli": null,
+  "head": "22222242616b65207465787475726520"
+ },
+ {
+  "tableVa": "0x140e74a68",
+  "path": "scripts/_bpyx.py",
+  "packedLen": 4524,
+  "dataOff": 15028424,
+  "brotli": null,
+  "head": "2222225f62707978202d2074696e7920"
+ },
+ {
+  "tableVa": "0x140e74a88",
+  "path": "scripts/make_lods.py",
+  "packedLen": 3956,
+  "dataOff": 15146376,
+  "brotli": null,
+  "head": "22222247656e657261746520616e204c"
+ },
+ {
+  "tableVa": "0x140e74aa8",
+  "path": "scripts/mesh_stats.py",
+  "packedLen": 3920,
+  "dataOff": 15150353,
+  "brotli": null,
+  "head": "222222427564676574207265706f7274"
+ },
+ {
+  "tableVa": "0x140e7d228",
+  "path": "scripts/_bpyx.py",
+  "packedLen": 4524,
+  "dataOff": 15028424,
+  "brotli": null,
+  "head": "2222225f62707978202d2074696e7920"
+ },
+ {
+  "tableVa": "0x140e7d248",
+  "path": "scripts/bind_mesh.py",
+  "packedLen": 4516,
+  "dataOff": 15162159,
+  "brotli": null,
+  "head": "222222536b696e206d65736865732074"
+ },
+ {
+  "tableVa": "0x140e7d268",
+  "path": "scripts/rig_check.py",
+  "packedLen": 9583,
+  "dataOff": 15166695,
+  "brotli": null,
+  "head": "22222256616c6964617465206120736b"
+ },
+ {
+  "tableVa": "0x140e7d288",
+  "path": "scripts/rigify_build.py",
+  "packedLen": 7387,
+  "dataOff": 15176301,
+  "brotli": null,
+  "head": "22222252696769667920706970656c69"
+ },
+ {
+  "tableVa": "0x140e7d2a8",
+  "path": "scripts/stress_poses.py",
+  "packedLen": 5318,
+  "dataOff": 15183711,
+  "brotli": null,
+  "head": "22222243726561746520612051415f53"
+ }
+]

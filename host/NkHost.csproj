@@ -1,0 +1,43 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>nuansakits</AssemblyName>
+    <RootNamespace>NkHost</RootNamespace>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <Version>0.2.36</Version>
+    <Product>NuansaKits</Product>
+    <Company>Nuansa Studio</Company>
+    <FileVersion>0.2.36.0</FileVersion>
+    <AssemblyTitle>NuansaKits</AssemblyTitle>
+    <Copyright>2026 Nuansa Studio</Copyright>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <CopyWebAssets>true</CopyWebAssets>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.3351.48" />
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="8.0.13" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="app.ico" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <!-- The web app in ../app is the recovered bundle; mirror it into wwwroot so the
+       binary is self-contained the way Tauri's embedded assets were. -->
+  <Target Name="CopyWebAssets" AfterTargets="Build" Condition="'$(CopyWebAssets)' == 'true'">
+    <ItemGroup>
+      <WebAssets Include="..\app\**\*" />
+    </ItemGroup>
+    <Copy SourceFiles="@(WebAssets)"
+          DestinationFiles="@(WebAssets->'$(OutDir)wwwroot\%(RecursiveDir)%(Filename)%(Extension)')"
+          SkipUnchangedFiles="true" />
+  </Target>
+
+</Project>

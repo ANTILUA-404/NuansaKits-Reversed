@@ -1,0 +1,35 @@
+# NuansaKits backend module names observed as `src\<name>.rs` string constants
+# in nuansakits.exe (Rust panic-location / source-path strings).
+#
+# This list EXCLUDES Rust std/core/alloc paths (`library\...`) and third-party
+# crates under `C:\Users\Ibaall\.cargo\registry\...`. Names below are the
+# application's own modules. The crate root is `nuansakits_lib` (seen in
+# `nuansakits_lib::AppState`), so lib.rs is the Tauri library entry point.
+account.rs
+accounts.rs
+agent.rs
+animxfer.rs
+assets.rs
+avatar.rs
+capture.rs
+cdbridge.rs
+checkpoint.rs
+eyes.rs
+lib.rs
+memory.rs
+native.rs
+objattach.rs
+obsidian.rs
+platform.rs
+presence.rs
+providers.rs
+remote.rs
+rigs.rs
+rpc.rs
+settings.rs
+shots.rs
+skillimport.rs
+skills.rs
+studio.rs
+uistyle.rs
+voice.rs

@@ -1,0 +1,6127 @@
+[
+ {
+  "off": 7487536,
+  "len": 64,
+  "ratio": 0.58,
+  "rec": "0xec8db0",
+  "head": "AWAVAUATVWSHì \u000f¶\u0001Hø\u0014wgH\u0015Ý±\u0000Hc\u0004H\u0001ÐÿàHÄ [_"
+ },
+ {
+  "off": 9936608,
+  "len": 72,
+  "ratio": 0.56,
+  "rec": "0xef5b90",
+  "head": "AWAVAUATVWUSHì(HÎy(\u0000t\u0015HF0ðHÿ\bu\u001eHN0èt®ÿÿë\u0013"
+ },
+ {
+  "off": 11277192,
+  "len": 72,
+  "ratio": 1,
+  "rec": "0xac13d8",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 11277689,
+  "len": 94,
+  "ratio": 1,
+  "rec": "0xac15d8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11277837,
+  "len": 96,
+  "ratio": 1,
+  "rec": "0xac1688",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11278031,
+  "len": 98,
+  "ratio": 1,
+  "rec": "0xac1738",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11278196,
+  "len": 116,
+  "ratio": 1,
+  "rec": "0xac1970",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11278313,
+  "len": 126,
+  "ratio": 1,
+  "rec": "0xac1868",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11278464,
+  "len": 119,
+  "ratio": 1,
+  "rec": "0xac18f8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11279063,
+  "len": 116,
+  "ratio": 1,
+  "rec": "0xac1be8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11279180,
+  "len": 126,
+  "ratio": 1,
+  "rec": "0xac1bd0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11279552,
+  "len": 119,
+  "ratio": 1,
+  "rec": "0xac1d38",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11402552,
+  "len": 116,
+  "ratio": 1,
+  "rec": "0xadfdb0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11402768,
+  "len": 119,
+  "ratio": 1,
+  "rec": "0xadfe88",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11421264,
+  "len": 111,
+  "ratio": 1,
+  "rec": "0xae46c0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11422513,
+  "len": 92,
+  "ratio": 1,
+  "rec": "0xae4b90",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11424376,
+  "len": 93,
+  "ratio": 1,
+  "rec": "0xae5338",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11428624,
+  "len": 83,
+  "ratio": 1,
+  "rec": "0xae6390",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 11428795,
+  "len": 85,
+  "ratio": 1,
+  "rec": "0xae7ba0",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 11428886,
+  "len": 80,
+  "ratio": 1,
+  "rec": "0xae64b0",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 11429064,
+  "len": 78,
+  "ratio": 1,
+  "rec": "0xae6518",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 11429304,
+  "len": 91,
+  "ratio": 1,
+  "rec": "0xae68c8",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 11429544,
+  "len": 81,
+  "ratio": 1,
+  "rec": "0xae6700",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 11429752,
+  "len": 78,
+  "ratio": 1,
+  "rec": "0xae6800",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 11429941,
+  "len": 72,
+  "ratio": 1,
+  "rec": "0xae6880",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 11430248,
+  "len": 75,
+  "ratio": 1,
+  "rec": "0xae69b8",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 11430881,
+  "len": 77,
+  "ratio": 1,
+  "rec": "0xae6c30",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 11431546,
+  "len": 80,
+  "ratio": 1,
+  "rec": "0xae6ed0",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 11433140,
+  "len": 85,
+  "ratio": 1,
+  "rec": "0xae7510",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 11472772,
+  "len": 94,
+  "ratio": 1,
+  "rec": "0xaf0fe8",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 11473384,
+  "len": 95,
+  "ratio": 1,
+  "rec": "0xaf1248",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 11474144,
+  "len": 95,
+  "ratio": 1,
+  "rec": "0xaf1540",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 11474760,
+  "len": 79,
+  "ratio": 1,
+  "rec": "0xaf19e0",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 11475136,
+  "len": 83,
+  "ratio": 1,
+  "rec": "0xaf1918",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 11475248,
+  "len": 86,
+  "ratio": 1,
+  "rec": "0xaf1988",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 11476688,
+  "len": 96,
+  "ratio": 1,
+  "rec": "0xaf1f38",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11476848,
+  "len": 98,
+  "ratio": 1,
+  "rec": "0xaf1fd8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11476992,
+  "len": 106,
+  "ratio": 1,
+  "rec": "0xaf2070",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11479488,
+  "len": 125,
+  "ratio": 1,
+  "rec": "0xaf2a40",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11496064,
+  "len": 94,
+  "ratio": 1,
+  "rec": "0xaf6be0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11496584,
+  "len": 95,
+  "ratio": 1,
+  "rec": "0xaf6ce8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11497648,
+  "len": 102,
+  "ratio": 1,
+  "rec": "0xb179d8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11497751,
+  "len": 106,
+  "ratio": 1,
+  "rec": "0xaf7188",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11505859,
+  "len": 99,
+  "ratio": 1,
+  "rec": "0xb0cdc8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11630514,
+  "len": 100,
+  "ratio": 1,
+  "rec": "0xb17818",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11630904,
+  "len": 102,
+  "ratio": 1,
+  "rec": "0xb179a0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11631864,
+  "len": 89,
+  "ratio": 1,
+  "rec": "0xb17d70",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 11632008,
+  "len": 101,
+  "ratio": 1,
+  "rec": "0xb17df0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11637176,
+  "len": 98,
+  "ratio": 1,
+  "rec": "0xb19220",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11648648,
+  "len": 93,
+  "ratio": 1,
+  "rec": "0xb1bee8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11649967,
+  "len": 95,
+  "ratio": 1,
+  "rec": "0xb1c410",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11650088,
+  "len": 124,
+  "ratio": 1,
+  "rec": "0xb1c4a8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11651282,
+  "len": 103,
+  "ratio": 1,
+  "rec": "0xb1c940",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11651495,
+  "len": 90,
+  "ratio": 1,
+  "rec": "0xb1ca08",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11652256,
+  "len": 96,
+  "ratio": 1,
+  "rec": "0xb1cd08",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11652416,
+  "len": 99,
+  "ratio": 1,
+  "rec": "0xb1cde8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11652656,
+  "len": 100,
+  "ratio": 1,
+  "rec": "0xb1ce98",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11652912,
+  "len": 101,
+  "ratio": 1,
+  "rec": "0xb1cf98",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11653053,
+  "len": 97,
+  "ratio": 1,
+  "rec": "0xb1d020",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11653437,
+  "len": 99,
+  "ratio": 1,
+  "rec": "0xb1d1d0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11653632,
+  "len": 99,
+  "ratio": 1,
+  "rec": "0xb1d268",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11661696,
+  "len": 106,
+  "ratio": 1,
+  "rec": "0xb1f1f0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11679623,
+  "len": 96,
+  "ratio": 1,
+  "rec": "0xb237e8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11679977,
+  "len": 112,
+  "ratio": 1,
+  "rec": "0xb23960",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11680496,
+  "len": 105,
+  "ratio": 1,
+  "rec": "0xb23b60",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11680800,
+  "len": 106,
+  "ratio": 1,
+  "rec": "0xb23cb8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11681376,
+  "len": 106,
+  "ratio": 1,
+  "rec": "0xb23ef0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11683896,
+  "len": 95,
+  "ratio": 1,
+  "rec": "0xb24898",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11714113,
+  "len": 100,
+  "ratio": 1,
+  "rec": "0xb327a0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11714392,
+  "len": 104,
+  "ratio": 1,
+  "rec": "0xb2bfc8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11714528,
+  "len": 100,
+  "ratio": 1,
+  "rec": "0xb2c048",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11715624,
+  "len": 103,
+  "ratio": 1,
+  "rec": "0xb33018",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11715728,
+  "len": 99,
+  "ratio": 1,
+  "rec": "0xb32600",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11716002,
+  "len": 98,
+  "ratio": 1,
+  "rec": "0xb2c608",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11716392,
+  "len": 100,
+  "ratio": 1,
+  "rec": "0xb2c790",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11716880,
+  "len": 105,
+  "ratio": 1,
+  "rec": "0xb2c980",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11717064,
+  "len": 106,
+  "ratio": 1,
+  "rec": "0xb2ca38",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11717856,
+  "len": 110,
+  "ratio": 1,
+  "rec": "0xb2cd50",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11719442,
+  "len": 112,
+  "ratio": 1,
+  "rec": "0xb2d388",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11720492,
+  "len": 113,
+  "ratio": 1,
+  "rec": "0xb2d7a0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11720680,
+  "len": 113,
+  "ratio": 1,
+  "rec": "0xb2d860",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11728330,
+  "len": 114,
+  "ratio": 1,
+  "rec": "0xb2f640",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11728496,
+  "len": 115,
+  "ratio": 1,
+  "rec": "0xb2f6e8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11734128,
+  "len": 115,
+  "ratio": 1,
+  "rec": "0xb30ce8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11735092,
+  "len": 117,
+  "ratio": 1,
+  "rec": "0xb310b0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11736416,
+  "len": 117,
+  "ratio": 1,
+  "rec": "0xb315d8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11737200,
+  "len": 107,
+  "ratio": 1,
+  "rec": "0xb31980",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11737624,
+  "len": 107,
+  "ratio": 1,
+  "rec": "0xb31a88",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11737960,
+  "len": 108,
+  "ratio": 1,
+  "rec": "0xb31bd8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11738232,
+  "len": 108,
+  "ratio": 1,
+  "rec": "0xb31ce8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11738476,
+  "len": 109,
+  "ratio": 1,
+  "rec": "0xb31de0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11738616,
+  "len": 111,
+  "ratio": 1,
+  "rec": "0xb31e68",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11740768,
+  "len": 100,
+  "ratio": 1,
+  "rec": "0xb326c8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11741304,
+  "len": 102,
+  "ratio": 1,
+  "rec": "0xb328e0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11742002,
+  "len": 95,
+  "ratio": 1,
+  "rec": "0xb32b98",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11742234,
+  "len": 96,
+  "ratio": 1,
+  "rec": "0xb32c80",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11742480,
+  "len": 96,
+  "ratio": 1,
+  "rec": "0xb32d78",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11742632,
+  "len": 98,
+  "ratio": 1,
+  "rec": "0xb32e10",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11742864,
+  "len": 111,
+  "ratio": 1,
+  "rec": "0xb32f00",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11751912,
+  "len": 109,
+  "ratio": 1,
+  "rec": "0xb35258",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11786112,
+  "len": 101,
+  "ratio": 1,
+  "rec": "0xb3d7e8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11787216,
+  "len": 96,
+  "ratio": 1,
+  "rec": "0xb3dc38",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11787528,
+  "len": 94,
+  "ratio": 1,
+  "rec": "0xb3dd68",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11788440,
+  "len": 100,
+  "ratio": 1,
+  "rec": "0xb24228",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11789520,
+  "len": 93,
+  "ratio": 1,
+  "rec": "0xb3e530",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11791320,
+  "len": 94,
+  "ratio": 1,
+  "rec": "0xb3ec38",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11791877,
+  "len": 96,
+  "ratio": 1,
+  "rec": "0xb3ee68",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11792280,
+  "len": 95,
+  "ratio": 1,
+  "rec": "0xb3eff8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11794424,
+  "len": 98,
+  "ratio": 1,
+  "rec": "0xb3f860",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11795418,
+  "len": 102,
+  "ratio": 1,
+  "rec": "0xb3fc48",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11795936,
+  "len": 102,
+  "ratio": 1,
+  "rec": "0xb3fe48",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11796387,
+  "len": 100,
+  "ratio": 1,
+  "rec": "0xb40008",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11796601,
+  "len": 96,
+  "ratio": 1,
+  "rec": "0xb400e0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11798303,
+  "len": 97,
+  "ratio": 1,
+  "rec": "0xb3ed88",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11798432,
+  "len": 114,
+  "ratio": 1,
+  "rec": "0xb40818",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11799840,
+  "len": 102,
+  "ratio": 1,
+  "rec": "0xb40d88",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11800989,
+  "len": 81,
+  "ratio": 1,
+  "rec": "0xb411f0",
+  "head": "Punycode overflows should not be possible due "
+ },
+ {
+  "off": 11801088,
+  "len": 92,
+  "ratio": 1,
+  "rec": "0xb41260",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11801208,
+  "len": 100,
+  "ratio": 1,
+  "rec": "0xb412e0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11907552,
+  "len": 95,
+  "ratio": 1,
+  "rec": "0xb5b240",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11907856,
+  "len": 104,
+  "ratio": 1,
+  "rec": "0xb5b380",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11908376,
+  "len": 111,
+  "ratio": 1,
+  "rec": "0xb5b588",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11910080,
+  "len": 115,
+  "ratio": 1,
+  "rec": "0xb5bc38",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11911240,
+  "len": 96,
+  "ratio": 1,
+  "rec": "0xb5c0b0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11912400,
+  "len": 101,
+  "ratio": 1,
+  "rec": "0xb5c538",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11913586,
+  "len": 104,
+  "ratio": 1,
+  "rec": "0xb5c9e0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11914039,
+  "len": 105,
+  "ratio": 1,
+  "rec": "0xb5cba8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11914738,
+  "len": 90,
+  "ratio": 1,
+  "rec": "0xb5ce50",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11915722,
+  "len": 104,
+  "ratio": 1,
+  "rec": "0xb5d310",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11917581,
+  "len": 71,
+  "ratio": 1,
+  "rec": "0xb5e828",
+  "head": "application/vnd.openxmlformats-officedocument."
+ },
+ {
+  "off": 11917683,
+  "len": 65,
+  "ratio": 1,
+  "rec": "0xb5e888",
+  "head": "application/vnd.openxmlformats-officedocument."
+ },
+ {
+  "off": 11917784,
+  "len": 73,
+  "ratio": 1,
+  "rec": "0xb5e8e8",
+  "head": "application/vnd.openxmlformats-officedocument."
+ },
+ {
+  "off": 11923900,
+  "len": 101,
+  "ratio": 1,
+  "rec": "0xb5f228",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11924064,
+  "len": 95,
+  "ratio": 1,
+  "rec": "0xb5f2c0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11925574,
+  "len": 93,
+  "ratio": 1,
+  "rec": "0xb5f8a8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11926328,
+  "len": 98,
+  "ratio": 1,
+  "rec": "0xb5fba0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11926824,
+  "len": 93,
+  "ratio": 1,
+  "rec": "0xb5fd88",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11927391,
+  "len": 104,
+  "ratio": 1,
+  "rec": "0xb5ffc8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11927568,
+  "len": 115,
+  "ratio": 1,
+  "rec": "0xb60470",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11928928,
+  "len": 111,
+  "ratio": 1,
+  "rec": "0xb60850",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11929824,
+  "len": 112,
+  "ratio": 1,
+  "rec": "0xb60958",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11930104,
+  "len": 101,
+  "ratio": 1,
+  "rec": "0xb60a60",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11930656,
+  "len": 108,
+  "ratio": 1,
+  "rec": "0xb60c90",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11931224,
+  "len": 101,
+  "ratio": 1,
+  "rec": "0xb60ec0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11931483,
+  "len": 101,
+  "ratio": 1,
+  "rec": "0xb60fc8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11931616,
+  "len": 102,
+  "ratio": 1,
+  "rec": "0xb61048",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11931744,
+  "len": 106,
+  "ratio": 1,
+  "rec": "0xb610d0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11933104,
+  "len": 103,
+  "ratio": 1,
+  "rec": "0xb61618",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11933880,
+  "len": 113,
+  "ratio": 1,
+  "rec": "0xb61930",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11934968,
+  "len": 114,
+  "ratio": 1,
+  "rec": "0xb61d70",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11935112,
+  "len": 114,
+  "ratio": 1,
+  "rec": "0xb61e00",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11935648,
+  "len": 98,
+  "ratio": 1,
+  "rec": "0xb62008",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11940698,
+  "len": 96,
+  "ratio": 1,
+  "rec": "0xb633c0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11940900,
+  "len": 100,
+  "ratio": 1,
+  "rec": "0xb63490",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11941116,
+  "len": 104,
+  "ratio": 1,
+  "rec": "0xb63568",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11941320,
+  "len": 116,
+  "ratio": 1,
+  "rec": "0xb63640",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11942272,
+  "len": 94,
+  "ratio": 1,
+  "rec": "0xb639e0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11942760,
+  "len": 96,
+  "ratio": 1,
+  "rec": "0xea9e60",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11942857,
+  "len": 107,
+  "ratio": 1,
+  "rec": "0xb63c38",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11947277,
+  "len": 109,
+  "ratio": 1,
+  "rec": "0xb64d80",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11947584,
+  "len": 98,
+  "ratio": 1,
+  "rec": "0xb17830",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11952384,
+  "len": 100,
+  "ratio": 1,
+  "rec": "0xb66168",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11953121,
+  "len": 106,
+  "ratio": 1,
+  "rec": "0xb66450",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 11973614,
+  "len": 625,
+  "ratio": 1,
+  "rec": "0xb6b660",
+  "head": " local roots = {\"Workspace\",\"ReplicatedStorage"
+ },
+ {
+  "off": 11984804,
+  "len": 401,
+  "ratio": 1,
+  "rec": "0xb6e138",
+  "head": "If a Roblox_Studio tool call fails, read its e"
+ },
+ {
+  "off": 11985672,
+  "len": 742,
+  "ratio": 1,
+  "rec": "0xb6e5f0",
+  "head": "Build quality (skill nk-build-quality, for eve"
+ },
+ {
+  "off": 11986432,
+  "len": 496,
+  "ratio": 1,
+  "rec": "0xb6e7f0",
+  "head": "Moving the character in a playtest: character_"
+ },
+ {
+  "off": 11987089,
+  "len": 382,
+  "ratio": 1,
+  "rec": "0xb6ea10",
+  "head": "Game Advisor: when the user brainstorms, talks"
+ },
+ {
+  "off": 11991105,
+  "len": 1068,
+  "ratio": 1,
+  "rec": "0xb6fc70",
+  "head": "You rewrite prompts for an AI agent that build"
+ },
+ {
+  "off": 14267971,
+  "len": 4767,
+  "ratio": 1,
+  "rec": "0xd9cff8",
+  "head": "{\"rigType\":\"R15\",\"name\":\"R15\",\"root\":\"Humanoid"
+ },
+ {
+  "off": 14272740,
+  "len": 1793,
+  "ratio": 1,
+  "rec": "0xd9d018",
+  "head": "{\"rigType\":\"R6\",\"name\":\"R6\",\"root\":\"HumanoidRo"
+ },
+ {
+  "off": 14332645,
+  "len": 3201,
+  "ratio": 1,
+  "rec": "0xe4e680",
+  "head": "--- id: rb-luau-core name: Luau Core descripti"
+ },
+ {
+  "off": 14335846,
+  "len": 31703,
+  "ratio": 1,
+  "rec": "0xe4e690",
+  "head": "# Luau Core Language: Full Reference  This ref"
+ },
+ {
+  "off": 14367565,
+  "len": 3078,
+  "ratio": 1,
+  "rec": "0xe4e6b0",
+  "head": "--- id: rb-luau-patterns name: Luau Patterns d"
+ },
+ {
+  "off": 14370643,
+  "len": 24003,
+  "ratio": 1,
+  "rec": "0xe4e6c0",
+  "head": "# Luau Patterns: Full Reference  > Examples ar"
+ },
+ {
+  "off": 14394659,
+  "len": 3207,
+  "ratio": 1,
+  "rec": "0xe4e6e0",
+  "head": "--- id: rb-luau-types name: Luau Types descrip"
+ },
+ {
+  "off": 14397866,
+  "len": 24356,
+  "ratio": 1,
+  "rec": "0xe4e6f0",
+  "head": "# Luau Type System: Full Reference   > **Code "
+ },
+ {
+  "off": 14422237,
+  "len": 3163,
+  "ratio": 1,
+  "rec": "0xe4e710",
+  "head": "--- id: rb-architecture name: Architecture des"
+ },
+ {
+  "off": 14425400,
+  "len": 23644,
+  "ratio": 0.99,
+  "rec": "0xe4e720",
+  "head": "# Roblox Architecture: Full Reference  Archite"
+ },
+ {
+  "off": 14449057,
+  "len": 3005,
+  "ratio": 1,
+  "rec": "0xe4e740",
+  "head": "--- id: rb-networking name: Networking descrip"
+ },
+ {
+  "off": 14452062,
+  "len": 39557,
+  "ratio": 1,
+  "rec": "0xe4e750",
+  "head": "# roblox networking: full reference  > Code ex"
+ },
+ {
+  "off": 14491630,
+  "len": 2778,
+  "ratio": 0.99,
+  "rec": "0xe4e770",
+  "head": "--- id: rb-security name: Security Deep Dive d"
+ },
+ {
+  "off": 14494408,
+  "len": 26128,
+  "ratio": 1,
+  "rec": "0xe4e780",
+  "head": "# Roblox Security & Anti-Exploit   > **Code in"
+ },
+ {
+  "off": 14520543,
+  "len": 2659,
+  "ratio": 1,
+  "rec": "0xe4e7a0",
+  "head": "--- id: rb-data name: Player Data description:"
+ },
+ {
+  "off": 14523202,
+  "len": 37924,
+  "ratio": 1,
+  "rec": "0xe4e7b0",
+  "head": "# roblox data persistence: full reference  > C"
+ },
+ {
+  "off": 14561140,
+  "len": 2971,
+  "ratio": 0.99,
+  "rec": "0xe4e7d0",
+  "head": "--- id: rb-server-data name: Server Data descr"
+ },
+ {
+  "off": 14564111,
+  "len": 27600,
+  "ratio": 1,
+  "rec": "0xe4e7e0",
+  "head": "# Roblox Server & Shared Data: Full Reference "
+ },
+ {
+  "off": 14591725,
+  "len": 2993,
+  "ratio": 1,
+  "rec": "0xe4e800",
+  "head": "--- id: rb-performance name: Performance Deep "
+ },
+ {
+  "off": 14594718,
+  "len": 24405,
+  "ratio": 1,
+  "rec": "0xe4e810",
+  "head": "# Roblox Performance: Full Reference   > **Cod"
+ },
+ {
+  "off": 14619136,
+  "len": 3152,
+  "ratio": 0.99,
+  "rec": "0xe4e830",
+  "head": "--- id: rb-studio-mcp name: Studio MCP descrip"
+ },
+ {
+  "off": 14622288,
+  "len": 34989,
+  "ratio": 1,
+  "rec": "0xe4e840",
+  "head": "# Roblox Studio MCP: Full Reference   > **Code"
+ },
+ {
+  "off": 14657288,
+  "len": 2715,
+  "ratio": 1,
+  "rec": "0xe4e860",
+  "head": "--- id: rb-building name: Building Deep Dive d"
+ },
+ {
+  "off": 14660003,
+  "len": 30419,
+  "ratio": 1,
+  "rec": "0xe4e870",
+  "head": "# Building 3D in Roblox: Full Reference   > **"
+ },
+ {
+  "off": 14690431,
+  "len": 3115,
+  "ratio": 0.99,
+  "rec": "0xe4e890",
+  "head": "--- id: rb-npc-ai name: NPC AI description: Us"
+ },
+ {
+  "off": 14693546,
+  "len": 21018,
+  "ratio": 1,
+  "rec": "0xe4e8a0",
+  "head": "# Roblox NPC & AI: Full Reference   > **Code i"
+ },
+ {
+  "off": 14714574,
+  "len": 3047,
+  "ratio": 1,
+  "rec": "0xe4e8c0",
+  "head": "--- id: rb-physics name: Physics description: "
+ },
+ {
+  "off": 14717621,
+  "len": 28673,
+  "ratio": 1,
+  "rec": "0xe4e8d0",
+  "head": "# Roblox Physics & Constraints: Full Reference"
+ },
+ {
+  "off": 14746302,
+  "len": 2569,
+  "ratio": 1,
+  "rec": "0xe4e8f0",
+  "head": "--- id: rb-input name: Input description: Use "
+ },
+ {
+  "off": 14748871,
+  "len": 39318,
+  "ratio": 1,
+  "rec": "0xe4e900",
+  "head": "# Roblox Input: Full Reference   > **Code in t"
+ },
+ {
+  "off": 14788198,
+  "len": 3161,
+  "ratio": 1,
+  "rec": "0xe4e920",
+  "head": "--- id: rb-camera name: Camera description: Us"
+ },
+ {
+  "off": 14791359,
+  "len": 22570,
+  "ratio": 1,
+  "rec": "0xe4e930",
+  "head": "# Roblox Camera: Full Reference   > **Code in "
+ },
+ {
+  "off": 14813940,
+  "len": 3173,
+  "ratio": 1,
+  "rec": "0xe4e950",
+  "head": "--- id: rb-lighting name: Lighting description"
+ },
+ {
+  "off": 14817113,
+  "len": 8679,
+  "ratio": 1,
+  "rec": "0xe4e960",
+  "head": "# Roblox Lighting & Atmosphere   > **Code in t"
+ },
+ {
+  "off": 14825800,
+  "len": 2959,
+  "ratio": 0.99,
+  "rec": "0xe4e980",
+  "head": "--- id: rb-audio name: Audio description: Use "
+ },
+ {
+  "off": 14828759,
+  "len": 11098,
+  "ratio": 1,
+  "rec": "0xe4e990",
+  "head": "# Roblox Audio: Full Reference   > **Code in t"
+ },
+ {
+  "off": 14839873,
+  "len": 2614,
+  "ratio": 1,
+  "rec": "0xe4e9b0",
+  "head": "--- id: rb-animation-vfx name: Animation & VFX"
+ },
+ {
+  "off": 14842487,
+  "len": 17966,
+  "ratio": 1,
+  "rec": "0xe4e9c0",
+  "head": "# roblox animation and vfx: full reference  > "
+ },
+ {
+  "off": 14860468,
+  "len": 2483,
+  "ratio": 1,
+  "rec": "0xe4e9e0",
+  "head": "--- id: rb-monetization name: Monetization Dee"
+ },
+ {
+  "off": 14862951,
+  "len": 20713,
+  "ratio": 0.99,
+  "rec": "0xe4e9f0",
+  "head": "# roblox monetization: full reference  > Code "
+ },
+ {
+  "off": 14883678,
+  "len": 2670,
+  "ratio": 0.98,
+  "rec": "0xe4ea10",
+  "head": "--- id: rb-game-design name: Game Design descr"
+ },
+ {
+  "off": 14886348,
+  "len": 45320,
+  "ratio": 0.99,
+  "rec": "0xe4ea20",
+  "head": "# Roblox Game Design Fundamentals: Full Refere"
+ },
+ {
+  "off": 14931688,
+  "len": 2822,
+  "ratio": 0.97,
+  "rec": "0xe4ea40",
+  "head": "--- id: rb-player-psychology name: Player Psyc"
+ },
+ {
+  "off": 14934510,
+  "len": 16651,
+  "ratio": 0.99,
+  "rec": "0xe4ea50",
+  "head": "# Roblox Player Psychology: Full Reference  Th"
+ },
+ {
+  "off": 14951173,
+  "len": 2615,
+  "ratio": 1,
+  "rec": "0xe4ea70",
+  "head": "--- id: rb-analytics name: Analytics descripti"
+ },
+ {
+  "off": 14953788,
+  "len": 23949,
+  "ratio": 1,
+  "rec": "0xe4ea80",
+  "head": "## Full Reference   > **Code in this reference"
+ },
+ {
+  "off": 14977752,
+  "len": 3267,
+  "ratio": 1,
+  "rec": "0xe4eaa0",
+  "head": "--- id: rb-localization name: Localization des"
+ },
+ {
+  "off": 14981019,
+  "len": 6998,
+  "ratio": 0.99,
+  "rec": "0xe4eab0",
+  "head": "# Roblox Localization: Full Reference  > **Cod"
+ },
+ {
+  "off": 14988037,
+  "len": 2897,
+  "ratio": 1,
+  "rec": "0xe4ead0",
+  "head": "--- id: rb-publish-checklist name: Publish Che"
+ },
+ {
+  "off": 14990934,
+  "len": 10262,
+  "ratio": 1,
+  "rec": "0xe4eae0",
+  "head": "# Roblox Publish Checklist: Full Reference  Th"
+ },
+ {
+  "off": 15002364,
+  "len": 8850,
+  "ratio": 1,
+  "rec": "0xe7c4d8",
+  "head": "--- id: blender-core name: Blender Core descri"
+ },
+ {
+  "off": 15011242,
+  "len": 9347,
+  "ratio": 0.99,
+  "rec": "0xe57770",
+  "head": "# bpy migration: 4.x â 5.3 (what LLM memory "
+ },
+ {
+  "off": 15020615,
+  "len": 7793,
+  "ratio": 1,
+  "rec": "0xe57790",
+  "head": "# bpy patterns (Blender 5.2, each block runs s"
+ },
+ {
+  "off": 15028424,
+  "len": 4524,
+  "ratio": 1,
+  "rec": "0xe577b0",
+  "head": "\"\"\"_bpyx - tiny shared helpers for blender-age"
+ },
+ {
+  "off": 15032969,
+  "len": 2015,
+  "ratio": 1,
+  "rec": "0xe577d0",
+  "head": "\"\"\"Report Blender version, engines, GPU, add-o"
+ },
+ {
+  "off": 15035009,
+  "len": 3292,
+  "ratio": 1,
+  "rec": "0xe577f0",
+  "head": "#!/usr/bin/env python3 \"\"\"Run a skill script i"
+ },
+ {
+  "off": 15038480,
+  "len": 6159,
+  "ratio": 1,
+  "rec": "0xe7c508",
+  "head": "--- id: blender-asset-qa name: Blender Asset Q"
+ },
+ {
+  "off": 15044658,
+  "len": 20244,
+  "ratio": 1,
+  "rec": "0xe5f8b8",
+  "head": "\"\"\"Mesh/asset QA: z-fighting, detached parts, "
+ },
+ {
+  "off": 15064925,
+  "len": 6443,
+  "ratio": 1,
+  "rec": "0xe5f8d8",
+  "head": "\"\"\"Render a multi-angle review contact sheet ("
+ },
+ {
+  "off": 15071488,
+  "len": 6362,
+  "ratio": 1,
+  "rec": "0xe7c538",
+  "head": "--- id: blender-export-pipelines name: Blender"
+ },
+ {
+  "off": 15077873,
+  "len": 3025,
+  "ratio": 0.99,
+  "rec": "0xe66908",
+  "head": "# Godot 4.x and Web (glTF 2.0)  ## glTF basics"
+ },
+ {
+  "off": 15080918,
+  "len": 4001,
+  "ratio": 0.99,
+  "rec": "0xe66928",
+  "head": "# Roblox (Creator Hub specs, verified 2026-10)"
+ },
+ {
+  "off": 15084938,
+  "len": 2357,
+  "ratio": 1,
+  "rec": "0xe66948",
+  "head": "# Unity (2022 LTS / Unity 6)  ## FBX settings "
+ },
+ {
+  "off": 15087315,
+  "len": 3200,
+  "ratio": 1,
+  "rec": "0xe66968",
+  "head": "# Unreal Engine 5.x  ## FBX settings (presets "
+ },
+ {
+  "off": 15090538,
+  "len": 9611,
+  "ratio": 1,
+  "rec": "0xe669a8",
+  "head": "\"\"\"Export objects/collections with engine pres"
+ },
+ {
+  "off": 15100365,
+  "len": 6241,
+  "ratio": 0.99,
+  "rec": "0xe7c568",
+  "head": "--- id: blender-retopology-uv name: Retopology"
+ },
+ {
+  "off": 15106628,
+  "len": 4594,
+  "ratio": 1,
+  "rec": "0xe6bb60",
+  "head": "\"\"\"Make a low-poly retopo copy of a dense mesh"
+ },
+ {
+  "off": 15111246,
+  "len": 4693,
+  "ratio": 1,
+  "rec": "0xe6bb80",
+  "head": "\"\"\"Measure (and optionally set) texel density "
+ },
+ {
+  "off": 15115957,
+  "len": 5243,
+  "ratio": 1,
+  "rec": "0xe6bba0",
+  "head": "\"\"\"Unwrap + pack UVs with production defaults;"
+ },
+ {
+  "off": 15121350,
+  "len": 6687,
+  "ratio": 1,
+  "rec": "0xe7c598",
+  "head": "--- id: blender-texture-baking name: Texture B"
+ },
+ {
+  "off": 15128057,
+  "len": 11253,
+  "ratio": 1,
+  "rec": "0xe70220",
+  "head": "\"\"\"Bake texture maps with Cycles: high->low (s"
+ },
+ {
+  "off": 15139401,
+  "len": 6955,
+  "ratio": 0.98,
+  "rec": "0xe7c5c8",
+  "head": "--- id: blender-game-optimization name: Game O"
+ },
+ {
+  "off": 15146376,
+  "len": 3956,
+  "ratio": 1,
+  "rec": "0xe73c98",
+  "head": "\"\"\"Generate an LOD chain (<name>_LOD1..N) with"
+ },
+ {
+  "off": 15150353,
+  "len": 3920,
+  "ratio": 1,
+  "rec": "0xe73cb8",
+  "head": "\"\"\"Budget report: tris/verts per object, mater"
+ },
+ {
+  "off": 15154401,
+  "len": 7738,
+  "ratio": 1,
+  "rec": "0xe7c5f8",
+  "head": "--- id: blender-character-rigging name: Charac"
+ },
+ {
+  "off": 15162159,
+  "len": 4516,
+  "ratio": 1,
+  "rec": "0xe7c458",
+  "head": "\"\"\"Skin meshes to an armature with robust auto"
+ },
+ {
+  "off": 15166695,
+  "len": 9583,
+  "ratio": 1,
+  "rec": "0xe7c478",
+  "head": "\"\"\"Validate a skeleton + its skinned meshes fo"
+ },
+ {
+  "off": 15176301,
+  "len": 7387,
+  "ratio": 1,
+  "rec": "0xe7c498",
+  "head": "\"\"\"Rigify pipeline: add + fit metarig, generat"
+ },
+ {
+  "off": 15183711,
+  "len": 5318,
+  "ratio": 1,
+  "rec": "0xe7c4b8",
+  "head": "\"\"\"Create a QA_Stress action with extreme pose"
+ },
+ {
+  "off": 15189669,
+  "len": 5439,
+  "ratio": 1,
+  "rec": "0xe98538",
+  "head": "--- id: scripting name: Luau Scripting descrip"
+ },
+ {
+  "off": 15195119,
+  "len": 4897,
+  "ratio": 1,
+  "rec": "0xe98558",
+  "head": "--- id: performance name: Performance & Optimi"
+ },
+ {
+  "off": 15200016,
+  "len": 2809,
+  "ratio": 1,
+  "rec": "0xe98578",
+  "head": "--- id: security name: Security & Anti-Exploit"
+ },
+ {
+  "off": 15202834,
+  "len": 4247,
+  "ratio": 1,
+  "rec": "0xe98598",
+  "head": "--- id: datastore name: Data & Persistence des"
+ },
+ {
+  "off": 15207083,
+  "len": 6250,
+  "ratio": 0.99,
+  "rec": "0xe985b8",
+  "head": "---  id: ui  name: UI & Interface  description"
+ },
+ {
+  "off": 15213342,
+  "len": 2583,
+  "ratio": 1,
+  "rec": "0xe985d8",
+  "head": "---  id: debugging  name: Debug & Playtest  de"
+ },
+ {
+  "off": 15215933,
+  "len": 2443,
+  "ratio": 1,
+  "rec": "0xe985f8",
+  "head": "--- id: building name: World Building descript"
+ },
+ {
+  "off": 15218384,
+  "len": 5528,
+  "ratio": 0.99,
+  "rec": "0xe98618",
+  "head": "--- id: modeling name: 3D Modeling description"
+ },
+ {
+  "off": 15223925,
+  "len": 8684,
+  "ratio": 1,
+  "rec": "0xe98638",
+  "head": "--- id: build-quality name: Build Quality desc"
+ },
+ {
+  "off": 15232621,
+  "len": 5018,
+  "ratio": 1,
+  "rec": "0xe98658",
+  "head": "--- id: asset-safety name: Asset Safety descri"
+ },
+ {
+  "off": 15237639,
+  "len": 4145,
+  "ratio": 0.99,
+  "rec": "0xe98678",
+  "head": "--- id: vfx name: VFX description: Use when ma"
+ },
+ {
+  "off": 15241784,
+  "len": 5209,
+  "ratio": 0.99,
+  "rec": "0xe98698",
+  "head": "--- id: animation name: Animation (Blender) de"
+ },
+ {
+  "off": 15246993,
+  "len": 6775,
+  "ratio": 1,
+  "rec": "0xe986b8",
+  "head": "--- id: icons name: Icon Generator description"
+ },
+ {
+  "off": 15253781,
+  "len": 6071,
+  "ratio": 0.99,
+  "rec": "0xe986d8",
+  "head": "--- id: claude-design name: Claude Design brid"
+ },
+ {
+  "off": 15259864,
+  "len": 2631,
+  "ratio": 1,
+  "rec": "0xe986f8",
+  "head": "--- id: monetization name: Monetization descri"
+ },
+ {
+  "off": 15262505,
+  "len": 11571,
+  "ratio": 0.99,
+  "rec": "0xe98718",
+  "head": "--- id: compliance name: Roblox Compliance des"
+ },
+ {
+  "off": 15274082,
+  "len": 4739,
+  "ratio": 1,
+  "rec": "0xe98738",
+  "head": "--- id: review name: Code Review & Refactor de"
+ },
+ {
+  "off": 15278828,
+  "len": 4814,
+  "ratio": 1,
+  "rec": "0xe98758",
+  "head": "--- id: advisor name: Game Advisor description"
+ },
+ {
+  "off": 15283655,
+  "len": 2842,
+  "ratio": 1,
+  "rec": "0xe98778",
+  "head": "--- id: advisor-audit name: Game Audit descrip"
+ },
+ {
+  "off": 15286510,
+  "len": 3662,
+  "ratio": 1,
+  "rec": "0xe98798",
+  "head": "--- id: advisor-board name: Game Review Board "
+ },
+ {
+  "off": 15290186,
+  "len": 2162,
+  "ratio": 1,
+  "rec": "0xe987b8",
+  "head": "--- id: advisor-market name: Genre & Competito"
+ },
+ {
+  "off": 15292363,
+  "len": 3096,
+  "ratio": 1,
+  "rec": "0xe987d8",
+  "head": "--- id: advisor-players name: Player Panel des"
+ },
+ {
+  "off": 15295474,
+  "len": 3128,
+  "ratio": 1,
+  "rec": "0xe987f8",
+  "head": "--- id: advisor-economy name: Economy & Robux "
+ },
+ {
+  "off": 15298616,
+  "len": 2760,
+  "ratio": 1,
+  "rec": "0xe98818",
+  "head": "--- id: advisor-launch name: Launch & Live Ops"
+ },
+ {
+  "off": 15301388,
+  "len": 2583,
+  "ratio": 1,
+  "rec": "0xe98838",
+  "head": "--- id: advisor-plan name: Game Plan descripti"
+ },
+ {
+  "off": 15306912,
+  "len": 434,
+  "ratio": 1,
+  "rec": "0xe99258",
+  "head": "<!doctype html><meta charset=utf-8><title>Nuan"
+ },
+ {
+  "off": 15360000,
+  "len": 105,
+  "ratio": 1,
+  "rec": "0xea6070",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15360676,
+  "len": 95,
+  "ratio": 1,
+  "rec": "0xea6308",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15361024,
+  "len": 109,
+  "ratio": 1,
+  "rec": "0xea6470",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15361368,
+  "len": 110,
+  "ratio": 1,
+  "rec": "0xea65c8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15361678,
+  "len": 105,
+  "ratio": 1,
+  "rec": "0xea69c0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15362520,
+  "len": 110,
+  "ratio": 1,
+  "rec": "0xea6a48",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15363064,
+  "len": 107,
+  "ratio": 1,
+  "rec": "0xea6c68",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15363817,
+  "len": 112,
+  "ratio": 1,
+  "rec": "0xea6f60",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15364200,
+  "len": 115,
+  "ratio": 1,
+  "rec": "0xea70e0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15364480,
+  "len": 66,
+  "ratio": 1,
+  "rec": "0xea71c8",
+  "head": "tuple variant MessageDialogButtons::OkCancelCu"
+ },
+ {
+  "off": 15364568,
+  "len": 69,
+  "ratio": 1,
+  "rec": "0xea7220",
+  "head": "tuple variant MessageDialogButtons::YesNoCance"
+ },
+ {
+  "off": 15372681,
+  "len": 106,
+  "ratio": 1,
+  "rec": "0xaf2528",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15372941,
+  "len": 94,
+  "ratio": 1,
+  "rec": "0xea92f0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15373064,
+  "len": 98,
+  "ratio": 1,
+  "rec": "0xea9388",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15373304,
+  "len": 98,
+  "ratio": 1,
+  "rec": "0xb618a0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15373432,
+  "len": 104,
+  "ratio": 1,
+  "rec": "0xb61e20",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15373568,
+  "len": 98,
+  "ratio": 1,
+  "rec": "0xb61f28",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15373696,
+  "len": 99,
+  "ratio": 1,
+  "rec": "0xb620c8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15373824,
+  "len": 100,
+  "ratio": 1,
+  "rec": "0xb62158",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15373952,
+  "len": 101,
+  "ratio": 1,
+  "rec": "0xb621b8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15375403,
+  "len": 101,
+  "ratio": 1,
+  "rec": "0xea9c98",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15375680,
+  "len": 99,
+  "ratio": 1,
+  "rec": "0xea9da8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15377193,
+  "len": 100,
+  "ratio": 1,
+  "rec": "0xeaa390",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15377391,
+  "len": 101,
+  "ratio": 1,
+  "rec": "0xeaa458",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15378776,
+  "len": 102,
+  "ratio": 1,
+  "rec": "0xeaa9c0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15379016,
+  "len": 98,
+  "ratio": 1,
+  "rec": "0xeaaab0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15380120,
+  "len": 101,
+  "ratio": 1,
+  "rec": "0xeaaf00",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15381048,
+  "len": 101,
+  "ratio": 1,
+  "rec": "0xeab2a0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15383438,
+  "len": 99,
+  "ratio": 1,
+  "rec": "0xeabbf8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15383651,
+  "len": 104,
+  "ratio": 1,
+  "rec": "0xeabcd0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15383894,
+  "len": 102,
+  "ratio": 1,
+  "rec": "0xeabdc0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15390544,
+  "len": 103,
+  "ratio": 1,
+  "rec": "0xead7b8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15390672,
+  "len": 100,
+  "ratio": 1,
+  "rec": "0xead838",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15402112,
+  "len": 100,
+  "ratio": 1,
+  "rec": "0xeb04e8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15402704,
+  "len": 103,
+  "ratio": 1,
+  "rec": "0xeb0738",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15403304,
+  "len": 103,
+  "ratio": 1,
+  "rec": "0xeb09a8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15404613,
+  "len": 102,
+  "ratio": 1,
+  "rec": "0xeb0eb0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15404824,
+  "len": 108,
+  "ratio": 1,
+  "rec": "0xeb0f88",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15404960,
+  "len": 99,
+  "ratio": 1,
+  "rec": "0xeb1008",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15405160,
+  "len": 102,
+  "ratio": 1,
+  "rec": "0xeb10d0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15405320,
+  "len": 111,
+  "ratio": 1,
+  "rec": "0xeb1178",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15405480,
+  "len": 92,
+  "ratio": 1,
+  "rec": "0xeb1208",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15405600,
+  "len": 106,
+  "ratio": 1,
+  "rec": "0xeb1290",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15405736,
+  "len": 100,
+  "ratio": 1,
+  "rec": "0xeb1310",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15443728,
+  "len": 96,
+  "ratio": 1,
+  "rec": "0xeba778",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15443973,
+  "len": 100,
+  "ratio": 1,
+  "rec": "0xeba870",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15444392,
+  "len": 91,
+  "ratio": 1,
+  "rec": "0xb5fd10",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15444920,
+  "len": 110,
+  "ratio": 1,
+  "rec": "0xebac28",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15445176,
+  "len": 104,
+  "ratio": 1,
+  "rec": "0xebad28",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15445384,
+  "len": 106,
+  "ratio": 1,
+  "rec": "0xebadf8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15446080,
+  "len": 108,
+  "ratio": 1,
+  "rec": "0xebb0b0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15446748,
+  "len": 101,
+  "ratio": 1,
+  "rec": "0xebb348",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15451424,
+  "len": 100,
+  "ratio": 1,
+  "rec": "0xebc588",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15451600,
+  "len": 78,
+  "ratio": 1,
+  "rec": "0xebc620",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15451728,
+  "len": 111,
+  "ratio": 1,
+  "rec": "0xebc638",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15452081,
+  "len": 125,
+  "ratio": 1,
+  "rec": "0xebc830",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15452232,
+  "len": 102,
+  "ratio": 1,
+  "rec": "0xebc8b0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15453163,
+  "len": 100,
+  "ratio": 1,
+  "rec": "0xebcc50",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15453664,
+  "len": 97,
+  "ratio": 1,
+  "rec": "0xebce48",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15454224,
+  "len": 99,
+  "ratio": 1,
+  "rec": "0xebd078",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15454376,
+  "len": 101,
+  "ratio": 1,
+  "rec": "0xebd110",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15455304,
+  "len": 104,
+  "ratio": 1,
+  "rec": "0xebd518",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15455976,
+  "len": 112,
+  "ratio": 1,
+  "rec": "0xebd770",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15457931,
+  "len": 75,
+  "ratio": 1,
+  "rec": "0xebded8",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15458032,
+  "len": 77,
+  "ratio": 1,
+  "rec": "0xb2c390",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15458144,
+  "len": 120,
+  "ratio": 1,
+  "rec": "0xebdfe0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15458848,
+  "len": 107,
+  "ratio": 1,
+  "rec": "0xebe290",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15468336,
+  "len": 105,
+  "ratio": 1,
+  "rec": "0xec07a0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15468496,
+  "len": 106,
+  "ratio": 1,
+  "rec": "0xec0840",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15469444,
+  "len": 100,
+  "ratio": 1,
+  "rec": "0xec0bf0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15469672,
+  "len": 102,
+  "ratio": 1,
+  "rec": "0xec0cd0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15470240,
+  "len": 106,
+  "ratio": 1,
+  "rec": "0xec0f10",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15470424,
+  "len": 97,
+  "ratio": 1,
+  "rec": "0xec0fc0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15470792,
+  "len": 118,
+  "ratio": 1,
+  "rec": "0xec1140",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15471248,
+  "len": 113,
+  "ratio": 1,
+  "rec": "0xec1378",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15471528,
+  "len": 109,
+  "ratio": 1,
+  "rec": "0xec1418",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15471664,
+  "len": 111,
+  "ratio": 1,
+  "rec": "0xec14a0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15472063,
+  "len": 105,
+  "ratio": 1,
+  "rec": "0xec1630",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15472368,
+  "len": 105,
+  "ratio": 1,
+  "rec": "0xec1760",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15472528,
+  "len": 118,
+  "ratio": 1,
+  "rec": "0xec1808",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15472912,
+  "len": 118,
+  "ratio": 1,
+  "rec": "0xec1988",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15473056,
+  "len": 119,
+  "ratio": 1,
+  "rec": "0xec1a18",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15473272,
+  "len": 105,
+  "ratio": 1,
+  "rec": "0xec1ae8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15473456,
+  "len": 112,
+  "ratio": 1,
+  "rec": "0xec1ba8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15473648,
+  "len": 105,
+  "ratio": 1,
+  "rec": "0xec1c60",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15473784,
+  "len": 105,
+  "ratio": 1,
+  "rec": "0xec1ce8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15484377,
+  "len": 107,
+  "ratio": 1,
+  "rec": "0xec4648",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15485860,
+  "len": 80,
+  "ratio": 1,
+  "rec": "0xac1228",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15486348,
+  "len": 112,
+  "ratio": 1,
+  "rec": "0xec4e00",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15486502,
+  "len": 109,
+  "ratio": 1,
+  "rec": "0xec4e98",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15486688,
+  "len": 113,
+  "ratio": 1,
+  "rec": "0xec4f58",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15486931,
+  "len": 104,
+  "ratio": 1,
+  "rec": "0xec5040",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15487430,
+  "len": 102,
+  "ratio": 1,
+  "rec": "0xec5230",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15487560,
+  "len": 106,
+  "ratio": 1,
+  "rec": "0xec9990",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15487701,
+  "len": 112,
+  "ratio": 1,
+  "rec": "0xec5348",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15488056,
+  "len": 98,
+  "ratio": 1,
+  "rec": "0xec54a0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15488216,
+  "len": 100,
+  "ratio": 1,
+  "rec": "0xec5540",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15488344,
+  "len": 106,
+  "ratio": 1,
+  "rec": "0xec6158",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15488488,
+  "len": 99,
+  "ratio": 1,
+  "rec": "0xec5650",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15488616,
+  "len": 94,
+  "ratio": 1,
+  "rec": "0xb3f7e0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15489128,
+  "len": 114,
+  "ratio": 1,
+  "rec": "0xb409e0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15489800,
+  "len": 119,
+  "ratio": 1,
+  "rec": "0xb40658",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15489944,
+  "len": 120,
+  "ratio": 1,
+  "rec": "0xb40bb0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15490382,
+  "len": 128,
+  "ratio": 1,
+  "rec": "0xec5dd0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15491770,
+  "len": 106,
+  "ratio": 1,
+  "rec": "0xec6328",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15492248,
+  "len": 102,
+  "ratio": 1,
+  "rec": "0xec6500",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15492496,
+  "len": 108,
+  "ratio": 1,
+  "rec": "0xec6600",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15492632,
+  "len": 107,
+  "ratio": 1,
+  "rec": "0xb3f0d8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15492833,
+  "len": 109,
+  "ratio": 1,
+  "rec": "0xec6750",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15493072,
+  "len": 106,
+  "ratio": 1,
+  "rec": "0xec6840",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15493266,
+  "len": 99,
+  "ratio": 1,
+  "rec": "0xec68f8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15493682,
+  "len": 125,
+  "ratio": 1,
+  "rec": "0xec6ab0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15493926,
+  "len": 103,
+  "ratio": 1,
+  "rec": "0xb1cba0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15494093,
+  "len": 104,
+  "ratio": 1,
+  "rec": "0xec6c38",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15494444,
+  "len": 96,
+  "ratio": 1,
+  "rec": "0xec6d90",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15494582,
+  "len": 102,
+  "ratio": 1,
+  "rec": "0xec6e20",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15494850,
+  "len": 99,
+  "ratio": 1,
+  "rec": "0xb23858",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15494989,
+  "len": 110,
+  "ratio": 1,
+  "rec": "0xb238a0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15495243,
+  "len": 104,
+  "ratio": 1,
+  "rec": "0xb239e0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15495480,
+  "len": 103,
+  "ratio": 1,
+  "rec": "0xec71a0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15495608,
+  "len": 105,
+  "ratio": 1,
+  "rec": "0xb1cb50",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15495840,
+  "len": 106,
+  "ratio": 1,
+  "rec": "0xec7310",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15496088,
+  "len": 107,
+  "ratio": 1,
+  "rec": "0xb23f50",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15497791,
+  "len": 100,
+  "ratio": 1,
+  "rec": "0xec7aa8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15498010,
+  "len": 101,
+  "ratio": 1,
+  "rec": "0xb24050",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15498232,
+  "len": 92,
+  "ratio": 1,
+  "rec": "0xb240e0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15501275,
+  "len": 99,
+  "ratio": 1,
+  "rec": "0xb3f358",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15501400,
+  "len": 91,
+  "ratio": 1,
+  "rec": "0xec88c0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15501670,
+  "len": 94,
+  "ratio": 1,
+  "rec": "0xec89c8",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15503816,
+  "len": 94,
+  "ratio": 1,
+  "rec": "0xae4c38",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15503936,
+  "len": 100,
+  "ratio": 1,
+  "rec": "0xec92a8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15504215,
+  "len": 102,
+  "ratio": 1,
+  "rec": "0xec93c0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15504746,
+  "len": 104,
+  "ratio": 1,
+  "rec": "0xec96a0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15505325,
+  "len": 104,
+  "ratio": 1,
+  "rec": "0xb3fd98",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15505904,
+  "len": 104,
+  "ratio": 1,
+  "rec": "0xec9a70",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15506256,
+  "len": 103,
+  "ratio": 1,
+  "rec": "0xec9bb8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15506408,
+  "len": 103,
+  "ratio": 1,
+  "rec": "0xec9c50",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15510497,
+  "len": 103,
+  "ratio": 1,
+  "rec": "0xecac50",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15510680,
+  "len": 96,
+  "ratio": 1,
+  "rec": "0xecad00",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15510832,
+  "len": 95,
+  "ratio": 1,
+  "rec": "0xecad90",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15511273,
+  "len": 98,
+  "ratio": 1,
+  "rec": "0xecbe70",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15511770,
+  "len": 102,
+  "ratio": 1,
+  "rec": "0xecb180",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15512056,
+  "len": 97,
+  "ratio": 1,
+  "rec": "0xecb280",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15512368,
+  "len": 106,
+  "ratio": 1,
+  "rec": "0xeccdf8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15513872,
+  "len": 109,
+  "ratio": 1,
+  "rec": "0xecb9f0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15514336,
+  "len": 111,
+  "ratio": 1,
+  "rec": "0xecbb50",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15514712,
+  "len": 95,
+  "ratio": 1,
+  "rec": "0xecbcb8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15515124,
+  "len": 96,
+  "ratio": 1,
+  "rec": "0xecbe58",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15518216,
+  "len": 98,
+  "ratio": 1,
+  "rec": "0xecca70",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15518424,
+  "len": 99,
+  "ratio": 1,
+  "rec": "0xeccb40",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15518576,
+  "len": 98,
+  "ratio": 1,
+  "rec": "0xeccbd8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15518785,
+  "len": 80,
+  "ratio": 1,
+  "rec": "0xeccc98",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15519096,
+  "len": 102,
+  "ratio": 1,
+  "rec": "0xb41050",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15520404,
+  "len": 99,
+  "ratio": 1,
+  "rec": "0xecd2f8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15520701,
+  "len": 108,
+  "ratio": 1,
+  "rec": "0xecd430",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15520840,
+  "len": 105,
+  "ratio": 1,
+  "rec": "0xecd4b8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15521064,
+  "len": 100,
+  "ratio": 1,
+  "rec": "0xecd590",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15521250,
+  "len": 102,
+  "ratio": 1,
+  "rec": "0xecd650",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15521432,
+  "len": 105,
+  "ratio": 1,
+  "rec": "0xecd708",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15521856,
+  "len": 106,
+  "ratio": 1,
+  "rec": "0xecd8b0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15522016,
+  "len": 109,
+  "ratio": 1,
+  "rec": "0xecd950",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15522384,
+  "len": 78,
+  "ratio": 1,
+  "rec": "0xecdaa0",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15522488,
+  "len": 96,
+  "ratio": 1,
+  "rec": "0xb5bc68",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15533112,
+  "len": 100,
+  "ratio": 1,
+  "rec": "0xed04a0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15533624,
+  "len": 100,
+  "ratio": 1,
+  "rec": "0xb5c410",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15533800,
+  "len": 101,
+  "ratio": 1,
+  "rec": "0xed0750",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15535176,
+  "len": 97,
+  "ratio": 1,
+  "rec": "0xed0cb0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15535464,
+  "len": 93,
+  "ratio": 1,
+  "rec": "0xed0dc8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15535624,
+  "len": 93,
+  "ratio": 1,
+  "rec": "0xed0e68",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15535744,
+  "len": 94,
+  "ratio": 1,
+  "rec": "0xed0ee0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15536056,
+  "len": 99,
+  "ratio": 1,
+  "rec": "0xed1020",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15536232,
+  "len": 106,
+  "ratio": 1,
+  "rec": "0xed10d8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15537040,
+  "len": 108,
+  "ratio": 1,
+  "rec": "0xed1400",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15537632,
+  "len": 111,
+  "ratio": 1,
+  "rec": "0xed1650",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15537792,
+  "len": 99,
+  "ratio": 1,
+  "rec": "0xed16e8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15538432,
+  "len": 112,
+  "ratio": 1,
+  "rec": "0xed1978",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15538600,
+  "len": 114,
+  "ratio": 1,
+  "rec": "0xed1a20",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15538840,
+  "len": 104,
+  "ratio": 1,
+  "rec": "0xed1b08",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15539336,
+  "len": 104,
+  "ratio": 1,
+  "rec": "0xed1cf8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15539856,
+  "len": 105,
+  "ratio": 1,
+  "rec": "0xed1f00",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15540554,
+  "len": 96,
+  "ratio": 1,
+  "rec": "0xed21b0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15541653,
+  "len": 100,
+  "ratio": 1,
+  "rec": "0xed2600",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15542155,
+  "len": 100,
+  "ratio": 1,
+  "rec": "0xed27f0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15544610,
+  "len": 101,
+  "ratio": 1,
+  "rec": "0xed3188",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15545744,
+  "len": 102,
+  "ratio": 1,
+  "rec": "0xed35f8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15546472,
+  "len": 125,
+  "ratio": 1,
+  "rec": "0xed39c8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15546888,
+  "len": 114,
+  "ratio": 1,
+  "rec": "0xed3a80",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15547032,
+  "len": 118,
+  "ratio": 1,
+  "rec": "0xed3b10",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15547304,
+  "len": 117,
+  "ratio": 1,
+  "rec": "0xed3c20",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15547935,
+  "len": 93,
+  "ratio": 1,
+  "rec": "0xed5a70",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15548029,
+  "len": 98,
+  "ratio": 1,
+  "rec": "0xed5520",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15548288,
+  "len": 110,
+  "ratio": 1,
+  "rec": "0xed3ff0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15548424,
+  "len": 117,
+  "ratio": 1,
+  "rec": "0xed4080",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15548624,
+  "len": 106,
+  "ratio": 1,
+  "rec": "0xed4140",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15548960,
+  "len": 117,
+  "ratio": 1,
+  "rec": "0xed4298",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15549248,
+  "len": 114,
+  "ratio": 1,
+  "rec": "0xed43b8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15549448,
+  "len": 109,
+  "ratio": 1,
+  "rec": "0xed4478",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15549584,
+  "len": 95,
+  "ratio": 1,
+  "rec": "0xed5c50",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15549728,
+  "len": 118,
+  "ratio": 1,
+  "rec": "0xed4598",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15549937,
+  "len": 96,
+  "ratio": 1,
+  "rec": "0xed4658",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15550136,
+  "len": 111,
+  "ratio": 1,
+  "rec": "0xed4728",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15550433,
+  "len": 103,
+  "ratio": 1,
+  "rec": "0xed4880",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15551622,
+  "len": 108,
+  "ratio": 1,
+  "rec": "0xed4cf8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15551952,
+  "len": 119,
+  "ratio": 1,
+  "rec": "0xed4e48",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15552106,
+  "len": 113,
+  "ratio": 1,
+  "rec": "0xed4ee0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15552624,
+  "len": 98,
+  "ratio": 1,
+  "rec": "0xed50d8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15552752,
+  "len": 103,
+  "ratio": 1,
+  "rec": "0xed5158",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15553008,
+  "len": 2048,
+  "ratio": 0.6,
+  "rec": "0xf11aa8",
+  "head": "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\b\u0000\u0000\u0000\u0000\u0000\u0000\u0000\b\u0000\u0000\u0000\u0000\u0000\u0000\u0000àó{@\u0001\u0000\u0000\u0000 ô{@\u0001\u0000\u0000\u0000°ô{@\u0001\u0000"
+ },
+ {
+  "off": 15553056,
+  "len": 2048,
+  "ratio": 0.62,
+  "rec": "0xf11a60",
+  "head": "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0018\u0000\u0000\u0000\u0000\u0000\u0000\u0000\b\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0002|@\u0001\u0000\u0000\u0000 ô{@\u0001\u0000\u0000\u0000\u0003|@\u0001\u0000"
+ },
+ {
+  "off": 15553142,
+  "len": 107,
+  "ratio": 1,
+  "rec": "0xed52e8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15553349,
+  "len": 100,
+  "ratio": 1,
+  "rec": "0xed53b0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15553525,
+  "len": 106,
+  "ratio": 1,
+  "rec": "0xed5460",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15553872,
+  "len": 104,
+  "ratio": 1,
+  "rec": "0xed55e0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15554040,
+  "len": 101,
+  "ratio": 1,
+  "rec": "0xed5660",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15554288,
+  "len": 115,
+  "ratio": 1,
+  "rec": "0xed5768",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15554456,
+  "len": 117,
+  "ratio": 1,
+  "rec": "0xed5810",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15554816,
+  "len": 103,
+  "ratio": 1,
+  "rec": "0xed5968",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15555016,
+  "len": 93,
+  "ratio": 1,
+  "rec": "0xed5a28",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15555280,
+  "len": 93,
+  "ratio": 1,
+  "rec": "0xed5b30",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15555514,
+  "len": 94,
+  "ratio": 1,
+  "rec": "0xed5c20",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15555880,
+  "len": 104,
+  "ratio": 1,
+  "rec": "0xed5d98",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15556072,
+  "len": 104,
+  "ratio": 1,
+  "rec": "0xed5e58",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15556376,
+  "len": 98,
+  "ratio": 1,
+  "rec": "0xed5f80",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15557984,
+  "len": 98,
+  "ratio": 1,
+  "rec": "0xed65c8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15558320,
+  "len": 102,
+  "ratio": 1,
+  "rec": "0xed6718",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15560757,
+  "len": 80,
+  "ratio": 1,
+  "rec": "0xec7fb0",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15561074,
+  "len": 103,
+  "ratio": 1,
+  "rec": "0xedcfa0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15561190,
+  "len": 108,
+  "ratio": 1,
+  "rec": "0xed7258",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15561328,
+  "len": 108,
+  "ratio": 1,
+  "rec": "0xed72e0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15562896,
+  "len": 112,
+  "ratio": 1,
+  "rec": "0xed7908",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15563040,
+  "len": 114,
+  "ratio": 1,
+  "rec": "0xedaa90",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15563155,
+  "len": 103,
+  "ratio": 1,
+  "rec": "0xed7a00",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15563922,
+  "len": 100,
+  "ratio": 1,
+  "rec": "0xed7cf8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15565744,
+  "len": 98,
+  "ratio": 1,
+  "rec": "0xed8418",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15573589,
+  "len": 103,
+  "ratio": 1,
+  "rec": "0xeda340",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15573693,
+  "len": 106,
+  "ratio": 1,
+  "rec": "0xeda328",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15573861,
+  "len": 103,
+  "ratio": 1,
+  "rec": "0xeda3d0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15575120,
+  "len": 101,
+  "ratio": 1,
+  "rec": "0xeda8b8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15575456,
+  "len": 112,
+  "ratio": 1,
+  "rec": "0xedaa18",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15575792,
+  "len": 105,
+  "ratio": 1,
+  "rec": "0xedac08",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15576096,
+  "len": 100,
+  "ratio": 1,
+  "rec": "0xedac88",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15576718,
+  "len": 109,
+  "ratio": 1,
+  "rec": "0xedafd0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15577248,
+  "len": 109,
+  "ratio": 1,
+  "rec": "0xedb138",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15577862,
+  "len": 101,
+  "ratio": 1,
+  "rec": "0xedb370",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15578250,
+  "len": 103,
+  "ratio": 1,
+  "rec": "0xedb4f8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15578704,
+  "len": 101,
+  "ratio": 1,
+  "rec": "0xedb6b8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15578952,
+  "len": 102,
+  "ratio": 1,
+  "rec": "0xeddef8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15579055,
+  "len": 102,
+  "ratio": 1,
+  "rec": "0xeddda8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15583606,
+  "len": 107,
+  "ratio": 1,
+  "rec": "0xedc9e8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15584224,
+  "len": 107,
+  "ratio": 1,
+  "rec": "0xedcc50",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15584992,
+  "len": 103,
+  "ratio": 1,
+  "rec": "0xedcf48",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15585208,
+  "len": 104,
+  "ratio": 1,
+  "rec": "0xedd028",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15585464,
+  "len": 97,
+  "ratio": 1,
+  "rec": "0xedd120",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15585760,
+  "len": 104,
+  "ratio": 1,
+  "rec": "0xedd250",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15586024,
+  "len": 99,
+  "ratio": 1,
+  "rec": "0xedd350",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15587792,
+  "len": 103,
+  "ratio": 1,
+  "rec": "0xedda38",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15589496,
+  "len": 90,
+  "ratio": 1,
+  "rec": "0xede0d8",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15589743,
+  "len": 111,
+  "ratio": 1,
+  "rec": "0xede1e0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15590049,
+  "len": 103,
+  "ratio": 1,
+  "rec": "0xede310",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15590208,
+  "len": 106,
+  "ratio": 1,
+  "rec": "0xede3b0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15590600,
+  "len": 103,
+  "ratio": 1,
+  "rec": "0xede530",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15591463,
+  "len": 101,
+  "ratio": 1,
+  "rec": "0xede890",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15591801,
+  "len": 100,
+  "ratio": 1,
+  "rec": "0xede9e0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15592395,
+  "len": 95,
+  "ratio": 1,
+  "rec": "0xedec30",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15592692,
+  "len": 101,
+  "ratio": 1,
+  "rec": "0xeded60",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15593080,
+  "len": 97,
+  "ratio": 1,
+  "rec": "0xedeee0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15593244,
+  "len": 99,
+  "ratio": 1,
+  "rec": "0xedf380",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15594512,
+  "len": 100,
+  "ratio": 1,
+  "rec": "0xedf480",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15595088,
+  "len": 106,
+  "ratio": 1,
+  "rec": "0xedf6c0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15596229,
+  "len": 104,
+  "ratio": 1,
+  "rec": "0xebb3b8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15596416,
+  "len": 109,
+  "ratio": 1,
+  "rec": "0xedfbf0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15596654,
+  "len": 113,
+  "ratio": 1,
+  "rec": "0xedfce0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15596840,
+  "len": 106,
+  "ratio": 1,
+  "rec": "0xedfd98",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15597082,
+  "len": 74,
+  "ratio": 1,
+  "rec": "0xedfe68",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15597223,
+  "len": 98,
+  "ratio": 1,
+  "rec": "0xedff10",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15597656,
+  "len": 101,
+  "ratio": 1,
+  "rec": "0xee00c0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15598728,
+  "len": 86,
+  "ratio": 1,
+  "rec": "0xee31e0",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15599426,
+  "len": 75,
+  "ratio": 1,
+  "rec": "0xee0790",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15599616,
+  "len": 86,
+  "ratio": 1,
+  "rec": "0xee0858",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15599752,
+  "len": 83,
+  "ratio": 1,
+  "rec": "0xee0c38",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15600116,
+  "len": 76,
+  "ratio": 1,
+  "rec": "0xee0a48",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15600368,
+  "len": 96,
+  "ratio": 1,
+  "rec": "0xee0b58",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15600822,
+  "len": 97,
+  "ratio": 1,
+  "rec": "0xee0d18",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15600944,
+  "len": 70,
+  "ratio": 1,
+  "rec": "0xea74f8",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15601232,
+  "len": 76,
+  "ratio": 1,
+  "rec": "0xee2d18",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15601349,
+  "len": 80,
+  "ratio": 1,
+  "rec": "0xee0f18",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15601541,
+  "len": 82,
+  "ratio": 1,
+  "rec": "0xee0fd8",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15601648,
+  "len": 84,
+  "ratio": 1,
+  "rec": "0xee25e0",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15601762,
+  "len": 85,
+  "ratio": 1,
+  "rec": "0xee10b8",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15601908,
+  "len": 88,
+  "ratio": 1,
+  "rec": "0xee1150",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15602088,
+  "len": 88,
+  "ratio": 1,
+  "rec": "0xee1208",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15602544,
+  "len": 77,
+  "ratio": 1,
+  "rec": "0xac11f8",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15603393,
+  "len": 86,
+  "ratio": 1,
+  "rec": "0xee1718",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15603827,
+  "len": 90,
+  "ratio": 1,
+  "rec": "0xedd1b0",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15604212,
+  "len": 81,
+  "ratio": 1,
+  "rec": "0xee3218",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15604503,
+  "len": 77,
+  "ratio": 1,
+  "rec": "0xee1b68",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15604664,
+  "len": 69,
+  "ratio": 1,
+  "rec": "0xee1c00",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15605306,
+  "len": 94,
+  "ratio": 1,
+  "rec": "0xee1eb8",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15605483,
+  "len": 100,
+  "ratio": 1,
+  "rec": "0xee1f50",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15605648,
+  "len": 82,
+  "ratio": 1,
+  "rec": "0xee1fe8",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15606011,
+  "len": 81,
+  "ratio": 1,
+  "rec": "0xee2150",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15606289,
+  "len": 81,
+  "ratio": 1,
+  "rec": "0xee2268",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15606567,
+  "len": 82,
+  "ratio": 1,
+  "rec": "0xee2380",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15607160,
+  "len": 79,
+  "ratio": 1,
+  "rec": "0xee25c8",
+  "head": "Windows stdio in console mode does not support"
+ },
+ {
+  "off": 15607584,
+  "len": 67,
+  "ratio": 1,
+  "rec": "0xee2768",
+  "head": "the number of hardware threads is not known fo"
+ },
+ {
+  "off": 15607688,
+  "len": 100,
+  "ratio": 1,
+  "rec": "0xee27f0",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15607990,
+  "len": 87,
+  "ratio": 1,
+  "rec": "0xee2910",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15608236,
+  "len": 96,
+  "ratio": 1,
+  "rec": "0xee2a10",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15608489,
+  "len": 85,
+  "ratio": 1,
+  "rec": "0xee2b00",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15608600,
+  "len": 90,
+  "ratio": 1,
+  "rec": "0xee2b78",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15608782,
+  "len": 83,
+  "ratio": 1,
+  "rec": "0xee2c28",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15608896,
+  "len": 87,
+  "ratio": 1,
+  "rec": "0xee2c98",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15609247,
+  "len": 76,
+  "ratio": 1,
+  "rec": "0xee3008",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15609472,
+  "len": 80,
+  "ratio": 1,
+  "rec": "0xee2ed8",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15609752,
+  "len": 71,
+  "ratio": 1,
+  "rec": "0xee3118",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15610171,
+  "len": 93,
+  "ratio": 1,
+  "rec": "0xee31a0",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15611352,
+  "len": 98,
+  "ratio": 1,
+  "rec": "0xee3640",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15611536,
+  "len": 103,
+  "ratio": 1,
+  "rec": "0xee36f8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15611728,
+  "len": 96,
+  "ratio": 1,
+  "rec": "0xee37b8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15617177,
+  "len": 75,
+  "ratio": 1,
+  "rec": "0xee4ce8",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15617280,
+  "len": 80,
+  "ratio": 1,
+  "rec": "0xae6760",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15617464,
+  "len": 112,
+  "ratio": 1,
+  "rec": "0xee4e30",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15622339,
+  "len": 121,
+  "ratio": 1,
+  "rec": "0xee6140",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15622528,
+  "len": 124,
+  "ratio": 1,
+  "rec": "0xee6200",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15622728,
+  "len": 112,
+  "ratio": 1,
+  "rec": "0xee62c0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15622928,
+  "len": 113,
+  "ratio": 1,
+  "rec": "0xee6388",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15623148,
+  "len": 113,
+  "ratio": 1,
+  "rec": "0xee6460",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15623664,
+  "len": 117,
+  "ratio": 1,
+  "rec": "0xee6668",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15625610,
+  "len": 106,
+  "ratio": 1,
+  "rec": "0xee6df8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15625768,
+  "len": 108,
+  "ratio": 1,
+  "rec": "0xea4f80",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15625904,
+  "len": 108,
+  "ratio": 1,
+  "rec": "0xee6f20",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15626040,
+  "len": 113,
+  "ratio": 1,
+  "rec": "0xee6fb0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15626232,
+  "len": 113,
+  "ratio": 1,
+  "rec": "0xea4fb0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15626496,
+  "len": 114,
+  "ratio": 1,
+  "rec": "0xea5040",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15626864,
+  "len": 115,
+  "ratio": 1,
+  "rec": "0xee65a8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15630072,
+  "len": 126,
+  "ratio": 1,
+  "rec": "0xea7e08",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15631144,
+  "len": 116,
+  "ratio": 1,
+  "rec": "0xee83a0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15633096,
+  "len": 95,
+  "ratio": 1,
+  "rec": "0xb24210",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15637104,
+  "len": 73,
+  "ratio": 1,
+  "rec": "0xac11e0",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15637328,
+  "len": 102,
+  "ratio": 1,
+  "rec": "0xee9bb8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15637456,
+  "len": 92,
+  "ratio": 1,
+  "rec": "0xea9a00",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15642336,
+  "len": 108,
+  "ratio": 1,
+  "rec": "0xeeaf50",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15642472,
+  "len": 100,
+  "ratio": 1,
+  "rec": "0xea9ed8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15642624,
+  "len": 92,
+  "ratio": 1,
+  "rec": "0xeeb0b8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15642832,
+  "len": 100,
+  "ratio": 1,
+  "rec": "0xeaaca8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15642960,
+  "len": 100,
+  "ratio": 1,
+  "rec": "0xeab1b8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15644400,
+  "len": 103,
+  "ratio": 1,
+  "rec": "0xeab4c0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15644872,
+  "len": 97,
+  "ratio": 1,
+  "rec": "0xeab608",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15645192,
+  "len": 94,
+  "ratio": 1,
+  "rec": "0xeab670",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15645545,
+  "len": 103,
+  "ratio": 1,
+  "rec": "0xeebbd8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15646166,
+  "len": 102,
+  "ratio": 1,
+  "rec": "0xeebe40",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15646296,
+  "len": 104,
+  "ratio": 1,
+  "rec": "0xeebec8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15646528,
+  "len": 95,
+  "ratio": 1,
+  "rec": "0xeebfa0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15646694,
+  "len": 108,
+  "ratio": 1,
+  "rec": "0xeec058",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15646878,
+  "len": 117,
+  "ratio": 1,
+  "rec": "0xeec118",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15647730,
+  "len": 101,
+  "ratio": 1,
+  "rec": "0xeec458",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15647978,
+  "len": 106,
+  "ratio": 1,
+  "rec": "0xeec558",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15648692,
+  "len": 120,
+  "ratio": 1,
+  "rec": "0xeec830",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15649967,
+  "len": 111,
+  "ratio": 1,
+  "rec": "0xea6d70",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15653268,
+  "len": 98,
+  "ratio": 1,
+  "rec": "0xeed9f8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15653688,
+  "len": 115,
+  "ratio": 1,
+  "rec": "0xeedc68",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15654976,
+  "len": 91,
+  "ratio": 1,
+  "rec": "0xeee0a0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15655189,
+  "len": 100,
+  "ratio": 1,
+  "rec": "0xeee180",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15656756,
+  "len": 97,
+  "ratio": 1,
+  "rec": "0xb248c0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15657502,
+  "len": 107,
+  "ratio": 1,
+  "rec": "0xee0108",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15657688,
+  "len": 104,
+  "ratio": 1,
+  "rec": "0xb63c50",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15658006,
+  "len": 121,
+  "ratio": 1,
+  "rec": "0xeeec90",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15658152,
+  "len": 105,
+  "ratio": 1,
+  "rec": "0xeeed18",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15658324,
+  "len": 115,
+  "ratio": 1,
+  "rec": "0xeeedc8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15658664,
+  "len": 119,
+  "ratio": 1,
+  "rec": "0xea79c8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15659072,
+  "len": 71,
+  "ratio": 1,
+  "rec": "0xee1320",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15660551,
+  "len": 95,
+  "ratio": 1,
+  "rec": "0xea9848",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15660647,
+  "len": 97,
+  "ratio": 1,
+  "rec": "0xeef6d0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15663552,
+  "len": 100,
+  "ratio": 1,
+  "rec": "0xef0228",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15663680,
+  "len": 113,
+  "ratio": 1,
+  "rec": "0xae45a8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15663833,
+  "len": 104,
+  "ratio": 1,
+  "rec": "0xef0348",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15664507,
+  "len": 103,
+  "ratio": 1,
+  "rec": "0xef05e8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15664836,
+  "len": 105,
+  "ratio": 1,
+  "rec": "0xef0730",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15664968,
+  "len": 107,
+  "ratio": 1,
+  "rec": "0xef0fb8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15667176,
+  "len": 108,
+  "ratio": 1,
+  "rec": "0xae2d98",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15668048,
+  "len": 90,
+  "ratio": 1,
+  "rec": "0xef13b0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15668330,
+  "len": 95,
+  "ratio": 1,
+  "rec": "0xef14d0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15668584,
+  "len": 97,
+  "ratio": 1,
+  "rec": "0xb3f088",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15668956,
+  "len": 101,
+  "ratio": 1,
+  "rec": "0xef1748",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15669857,
+  "len": 100,
+  "ratio": 1,
+  "rec": "0xef24b0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15669958,
+  "len": 99,
+  "ratio": 1,
+  "rec": "0xef1b30",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15670256,
+  "len": 92,
+  "ratio": 1,
+  "rec": "0xebcc68",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15670400,
+  "len": 93,
+  "ratio": 1,
+  "rec": "0xebcdc8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15670520,
+  "len": 107,
+  "ratio": 1,
+  "rec": "0xef1d68",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15670656,
+  "len": 98,
+  "ratio": 1,
+  "rec": "0xef1de8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15671251,
+  "len": 113,
+  "ratio": 1,
+  "rec": "0xebcf80",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15671392,
+  "len": 94,
+  "ratio": 1,
+  "rec": "0xef20c0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15671768,
+  "len": 76,
+  "ratio": 1,
+  "rec": "0xac12d8",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15672019,
+  "len": 93,
+  "ratio": 1,
+  "rec": "0xef2338",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15672226,
+  "len": 97,
+  "ratio": 1,
+  "rec": "0xef2408",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15672352,
+  "len": 105,
+  "ratio": 1,
+  "rec": "0xef2490",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15672520,
+  "len": 99,
+  "ratio": 1,
+  "rec": "0xef2888",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15674420,
+  "len": 109,
+  "ratio": 1,
+  "rec": "0xef2ca8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15674632,
+  "len": 105,
+  "ratio": 1,
+  "rec": "0xef2d78",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15675056,
+  "len": 109,
+  "ratio": 1,
+  "rec": "0xef2f20",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15675336,
+  "len": 103,
+  "ratio": 1,
+  "rec": "0xef3030",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15676184,
+  "len": 104,
+  "ratio": 1,
+  "rec": "0xef3388",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15676344,
+  "len": 105,
+  "ratio": 1,
+  "rec": "0xef3428",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15676624,
+  "len": 105,
+  "ratio": 1,
+  "rec": "0xef3540",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15676784,
+  "len": 106,
+  "ratio": 1,
+  "rec": "0xef35e0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15677088,
+  "len": 97,
+  "ratio": 1,
+  "rec": "0xef3708",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15677351,
+  "len": 97,
+  "ratio": 1,
+  "rec": "0xef3860",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15677872,
+  "len": 102,
+  "ratio": 1,
+  "rec": "0xef3a18",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15678600,
+  "len": 106,
+  "ratio": 1,
+  "rec": "0xef3cf8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15678808,
+  "len": 124,
+  "ratio": 1,
+  "rec": "0xef3dd8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15678984,
+  "len": 106,
+  "ratio": 1,
+  "rec": "0xef3e78",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15679168,
+  "len": 107,
+  "ratio": 1,
+  "rec": "0xef3f30",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15679502,
+  "len": 99,
+  "ratio": 1,
+  "rec": "0xef4078",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15679856,
+  "len": 100,
+  "ratio": 1,
+  "rec": "0xef41d8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15680032,
+  "len": 116,
+  "ratio": 1,
+  "rec": "0xef4298",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15680176,
+  "len": 104,
+  "ratio": 1,
+  "rec": "0xef4320",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15680312,
+  "len": 109,
+  "ratio": 1,
+  "rec": "0xef43a8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15680520,
+  "len": 105,
+  "ratio": 1,
+  "rec": "0xef4478",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15682280,
+  "len": 106,
+  "ratio": 1,
+  "rec": "0xef4b58",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15682776,
+  "len": 107,
+  "ratio": 1,
+  "rec": "0xef4d48",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15683104,
+  "len": 110,
+  "ratio": 1,
+  "rec": "0xef4e90",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15683456,
+  "len": 111,
+  "ratio": 1,
+  "rec": "0xef1b48",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15683712,
+  "len": 102,
+  "ratio": 1,
+  "rec": "0xef50e8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15684440,
+  "len": 102,
+  "ratio": 1,
+  "rec": "0xef3d40",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15684568,
+  "len": 102,
+  "ratio": 1,
+  "rec": "0xef5440",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15684840,
+  "len": 102,
+  "ratio": 1,
+  "rec": "0xef5550",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15685040,
+  "len": 105,
+  "ratio": 1,
+  "rec": "0xef5620",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15685509,
+  "len": 110,
+  "ratio": 1,
+  "rec": "0xef57f8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15685648,
+  "len": 114,
+  "ratio": 1,
+  "rec": "0xef5888",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15685807,
+  "len": 125,
+  "ratio": 1,
+  "rec": "0xef5930",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15685960,
+  "len": 104,
+  "ratio": 1,
+  "rec": "0xef59b8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15686096,
+  "len": 103,
+  "ratio": 1,
+  "rec": "0xec9bd0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15686200,
+  "len": 126,
+  "ratio": 1,
+  "rec": "0xef8710",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15686327,
+  "len": 105,
+  "ratio": 1,
+  "rec": "0xeb0ec8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15686433,
+  "len": 79,
+  "ratio": 1,
+  "rec": "0xee0580",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15686631,
+  "len": 83,
+  "ratio": 1,
+  "rec": "0xef5c40",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15687248,
+  "len": 96,
+  "ratio": 1,
+  "rec": "0xeebf10",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15687472,
+  "len": 100,
+  "ratio": 1,
+  "rec": "0xef5f98",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15687648,
+  "len": 100,
+  "ratio": 1,
+  "rec": "0xef6068",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15688192,
+  "len": 97,
+  "ratio": 1,
+  "rec": "0xef6268",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15688320,
+  "len": 111,
+  "ratio": 1,
+  "rec": "0xef62f0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15688521,
+  "len": 101,
+  "ratio": 1,
+  "rec": "0xef63b0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15688792,
+  "len": 109,
+  "ratio": 1,
+  "rec": "0xef64f8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15689088,
+  "len": 103,
+  "ratio": 1,
+  "rec": "0xef65e8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15689283,
+  "len": 100,
+  "ratio": 1,
+  "rec": "0xef66a8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15689493,
+  "len": 105,
+  "ratio": 1,
+  "rec": "0xef6780",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15689752,
+  "len": 101,
+  "ratio": 1,
+  "rec": "0xec9c68",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15689904,
+  "len": 106,
+  "ratio": 1,
+  "rec": "0xef7328",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15690011,
+  "len": 99,
+  "ratio": 1,
+  "rec": "0xef6980",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15690304,
+  "len": 106,
+  "ratio": 1,
+  "rec": "0xeec190",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15690480,
+  "len": 101,
+  "ratio": 1,
+  "rec": "0xef6b58",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15690640,
+  "len": 104,
+  "ratio": 1,
+  "rec": "0xef6c00",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15690776,
+  "len": 112,
+  "ratio": 1,
+  "rec": "0xeb1358",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15690920,
+  "len": 106,
+  "ratio": 1,
+  "rec": "0xef6d18",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15691240,
+  "len": 101,
+  "ratio": 1,
+  "rec": "0xef6e50",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15692298,
+  "len": 106,
+  "ratio": 1,
+  "rec": "0xef7278",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15692681,
+  "len": 107,
+  "ratio": 1,
+  "rec": "0xef73f8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15693864,
+  "len": 109,
+  "ratio": 1,
+  "rec": "0xef7898",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15694016,
+  "len": 107,
+  "ratio": 1,
+  "rec": "0xef7930",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15694332,
+  "len": 111,
+  "ratio": 1,
+  "rec": "0xef7a70",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15694496,
+  "len": 113,
+  "ratio": 1,
+  "rec": "0xef7b48",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15694688,
+  "len": 105,
+  "ratio": 1,
+  "rec": "0xef7bd0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15695208,
+  "len": 103,
+  "ratio": 1,
+  "rec": "0xeba378",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15695424,
+  "len": 112,
+  "ratio": 1,
+  "rec": "0xef7eb8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15695928,
+  "len": 111,
+  "ratio": 1,
+  "rec": "0xef80a8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15696064,
+  "len": 110,
+  "ratio": 1,
+  "rec": "0xef8130",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15696417,
+  "len": 113,
+  "ratio": 1,
+  "rec": "0xef8298",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15696584,
+  "len": 114,
+  "ratio": 1,
+  "rec": "0xef83c8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15696894,
+  "len": 123,
+  "ratio": 1,
+  "rec": "0xeba390",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15697048,
+  "len": 124,
+  "ratio": 1,
+  "rec": "0xef8518",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15698240,
+  "len": 125,
+  "ratio": 1,
+  "rec": "0xeba3c0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15698800,
+  "len": 112,
+  "ratio": 1,
+  "rec": "0xef8be8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15699018,
+  "len": 110,
+  "ratio": 1,
+  "rec": "0xef8cc0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15700456,
+  "len": 112,
+  "ratio": 1,
+  "rec": "0xeb1388",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15700718,
+  "len": 112,
+  "ratio": 1,
+  "rec": "0xef9360",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15701194,
+  "len": 98,
+  "ratio": 1,
+  "rec": "0xae4cd0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15701345,
+  "len": 72,
+  "ratio": 1,
+  "rec": "0xae6658",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15701504,
+  "len": 111,
+  "ratio": 1,
+  "rec": "0xef9698",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15702075,
+  "len": 116,
+  "ratio": 1,
+  "rec": "0xef98b0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15702334,
+  "len": 128,
+  "ratio": 1,
+  "rec": "0xef99e8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15721034,
+  "len": 103,
+  "ratio": 1,
+  "rec": "0xefe2b8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15721912,
+  "len": 109,
+  "ratio": 1,
+  "rec": "0xefe628",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15722096,
+  "len": 103,
+  "ratio": 1,
+  "rec": "0xefe6d8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15750076,
+  "len": 110,
+  "ratio": 1,
+  "rec": "0xf0a808",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15771844,
+  "len": 92,
+  "ratio": 1,
+  "rec": "0xf0a928",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15772520,
+  "len": 90,
+  "ratio": 1,
+  "rec": "0xf0abc8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15774573,
+  "len": 89,
+  "ratio": 1,
+  "rec": "0xea7e50",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15774688,
+  "len": 92,
+  "ratio": 1,
+  "rec": "0xf0b440",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15774827,
+  "len": 107,
+  "ratio": 1,
+  "rec": "0xf0b4d8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15775302,
+  "len": 101,
+  "ratio": 1,
+  "rec": "0xf0b6b0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15775760,
+  "len": 111,
+  "ratio": 1,
+  "rec": "0xf0b880",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15775896,
+  "len": 105,
+  "ratio": 1,
+  "rec": "0xec16d8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15776121,
+  "len": 99,
+  "ratio": 1,
+  "rec": "0xefe100",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15776344,
+  "len": 104,
+  "ratio": 1,
+  "rec": "0xf0bac8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15776576,
+  "len": 104,
+  "ratio": 1,
+  "rec": "0xefe588",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15778086,
+  "len": 83,
+  "ratio": 1,
+  "rec": "0xf0c180",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15778744,
+  "len": 81,
+  "ratio": 1,
+  "rec": "0xf0c410",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15779072,
+  "len": 96,
+  "ratio": 1,
+  "rec": "0xf0c598",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15779580,
+  "len": 97,
+  "ratio": 1,
+  "rec": "0xf10950",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15779976,
+  "len": 99,
+  "ratio": 1,
+  "rec": "0xf0c8f0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15780656,
+  "len": 96,
+  "ratio": 1,
+  "rec": "0xf0cb98",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15780784,
+  "len": 107,
+  "ratio": 1,
+  "rec": "0xf0cc20",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15781261,
+  "len": 99,
+  "ratio": 1,
+  "rec": "0xf0cdf8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15781832,
+  "len": 100,
+  "ratio": 1,
+  "rec": "0xf0d030",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15782000,
+  "len": 101,
+  "ratio": 1,
+  "rec": "0xf0d0e0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15782326,
+  "len": 101,
+  "ratio": 1,
+  "rec": "0xf0d220",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15782606,
+  "len": 101,
+  "ratio": 1,
+  "rec": "0xf0d338",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15783977,
+  "len": 106,
+  "ratio": 1,
+  "rec": "0xf0d898",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15784112,
+  "len": 107,
+  "ratio": 1,
+  "rec": "0xf0d920",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15784344,
+  "len": 96,
+  "ratio": 1,
+  "rec": "0xed64c8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15793816,
+  "len": 108,
+  "ratio": 1,
+  "rec": "0xf0ff40",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15794400,
+  "len": 104,
+  "ratio": 1,
+  "rec": "0xf10188",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15795126,
+  "len": 72,
+  "ratio": 1,
+  "rec": "0xac1240",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15795465,
+  "len": 93,
+  "ratio": 1,
+  "rec": "0xf10568",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15795644,
+  "len": 95,
+  "ratio": 1,
+  "rec": "0xb3dbb8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15795766,
+  "len": 96,
+  "ratio": 1,
+  "rec": "0xf10698",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15795982,
+  "len": 99,
+  "ratio": 1,
+  "rec": "0xf10778",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15796244,
+  "len": 86,
+  "ratio": 1,
+  "rec": "0xf10870",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15796968,
+  "len": 100,
+  "ratio": 1,
+  "rec": "0xf10b50",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15797709,
+  "len": 89,
+  "ratio": 1,
+  "rec": "0xf10e28",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15797824,
+  "len": 98,
+  "ratio": 1,
+  "rec": "0xf10ef0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15798084,
+  "len": 90,
+  "ratio": 1,
+  "rec": "0xf10fa0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15798293,
+  "len": 110,
+  "ratio": 1,
+  "rec": "0xf11818",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15798404,
+  "len": 95,
+  "ratio": 1,
+  "rec": "0xf110e8",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15800416,
+  "len": 122,
+  "ratio": 1,
+  "rec": "0xf118e0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15800616,
+  "len": 120,
+  "ratio": 1,
+  "rec": "0xf119a8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15801132,
+  "len": 106,
+  "ratio": 1,
+  "rec": "0xf11b98",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15801317,
+  "len": 108,
+  "ratio": 1,
+  "rec": "0xf11c58",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15801456,
+  "len": 98,
+  "ratio": 1,
+  "rec": "0xf11cd8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15801584,
+  "len": 103,
+  "ratio": 1,
+  "rec": "0xf11d58",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15804614,
+  "len": 104,
+  "ratio": 1,
+  "rec": "0xf12950",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15804888,
+  "len": 103,
+  "ratio": 1,
+  "rec": "0xf12a40",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15805688,
+  "len": 92,
+  "ratio": 1,
+  "rec": "0xf12d58",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15805808,
+  "len": 95,
+  "ratio": 1,
+  "rec": "0xf12dd0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15807064,
+  "len": 109,
+  "ratio": 1,
+  "rec": "0xf132c8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15807272,
+  "len": 109,
+  "ratio": 1,
+  "rec": "0xf13398",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15807408,
+  "len": 103,
+  "ratio": 1,
+  "rec": "0xf13418",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15807619,
+  "len": 112,
+  "ratio": 1,
+  "rec": "0xf134f8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15807760,
+  "len": 105,
+  "ratio": 1,
+  "rec": "0xf13580",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15807926,
+  "len": 107,
+  "ratio": 1,
+  "rec": "0xf13628",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15808096,
+  "len": 82,
+  "ratio": 1,
+  "rec": "0xf136b8",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15808741,
+  "len": 89,
+  "ratio": 1,
+  "rec": "0xee79c8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15808880,
+  "len": 95,
+  "ratio": 1,
+  "rec": "0xf139d0",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15809000,
+  "len": 80,
+  "ratio": 1,
+  "rec": "0xf13a40",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15809112,
+  "len": 81,
+  "ratio": 1,
+  "rec": "0xee0238",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15809224,
+  "len": 81,
+  "ratio": 1,
+  "rec": "0xea7510",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15809552,
+  "len": 82,
+  "ratio": 1,
+  "rec": "0xee0340",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15809688,
+  "len": 84,
+  "ratio": 1,
+  "rec": "0xf13cf0",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15809840,
+  "len": 76,
+  "ratio": 1,
+  "rec": "0xee5e88",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15810127,
+  "len": 99,
+  "ratio": 1,
+  "rec": "0xea81e8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15810536,
+  "len": 100,
+  "ratio": 1,
+  "rec": "0xf14050",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15810742,
+  "len": 105,
+  "ratio": 1,
+  "rec": "0xf14120",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15811081,
+  "len": 121,
+  "ratio": 1,
+  "rec": "0xf14288",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15811987,
+  "len": 117,
+  "ratio": 1,
+  "rec": "0xebb220",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15812440,
+  "len": 95,
+  "ratio": 1,
+  "rec": "0xf147b8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15812712,
+  "len": 75,
+  "ratio": 1,
+  "rec": "0xf14da0",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15812792,
+  "len": 73,
+  "ratio": 1,
+  "rec": "0xea74a8",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15812866,
+  "len": 79,
+  "ratio": 1,
+  "rec": "0xae69d0",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15813104,
+  "len": 103,
+  "ratio": 1,
+  "rec": "0xeed458",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15813488,
+  "len": 112,
+  "ratio": 1,
+  "rec": "0xf15988",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15813888,
+  "len": 90,
+  "ratio": 1,
+  "rec": "0xf14d60",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15814075,
+  "len": 94,
+  "ratio": 1,
+  "rec": "0xf14e20",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15815231,
+  "len": 75,
+  "ratio": 1,
+  "rec": "0xf15290",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15815676,
+  "len": 91,
+  "ratio": 1,
+  "rec": "0xedf768",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15817168,
+  "len": 104,
+  "ratio": 1,
+  "rec": "0xb5fab8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15817544,
+  "len": 112,
+  "ratio": 1,
+  "rec": "0xb5fb20",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15817723,
+  "len": 79,
+  "ratio": 1,
+  "rec": "0xb633e0",
+  "head": "/rustc/59807616e1fa2540724bfbac14d7976d7e4a386"
+ },
+ {
+  "off": 15826436,
+  "len": 101,
+  "ratio": 1,
+  "rec": "0xf17e70",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15835812,
+  "len": 95,
+  "ratio": 1,
+  "rec": "0xf1a308",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15836176,
+  "len": 105,
+  "ratio": 1,
+  "rec": "0xf1a480",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15836621,
+  "len": 96,
+  "ratio": 1,
+  "rec": "0xf1a630",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15836913,
+  "len": 102,
+  "ratio": 1,
+  "rec": "0xf1a758",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15837040,
+  "len": 97,
+  "ratio": 1,
+  "rec": "0xf1a7d8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15837216,
+  "len": 108,
+  "ratio": 1,
+  "rec": "0xf1a890",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15839171,
+  "len": 111,
+  "ratio": 1,
+  "rec": "0xf1b038",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15844384,
+  "len": 105,
+  "ratio": 1,
+  "rec": "0xf1c490",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15844544,
+  "len": 104,
+  "ratio": 1,
+  "rec": "0xf1c530",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15845233,
+  "len": 105,
+  "ratio": 1,
+  "rec": "0xf1c7e0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15846872,
+  "len": 111,
+  "ratio": 1,
+  "rec": "0xf1ce48",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15847080,
+  "len": 111,
+  "ratio": 1,
+  "rec": "0xf1cf18",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15847216,
+  "len": 112,
+  "ratio": 1,
+  "rec": "0xf1cfa8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15847384,
+  "len": 112,
+  "ratio": 1,
+  "rec": "0xf1d050",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15847537,
+  "len": 112,
+  "ratio": 1,
+  "rec": "0xf1d0e8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15847728,
+  "len": 113,
+  "ratio": 1,
+  "rec": "0xf1d1a8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15848016,
+  "len": 114,
+  "ratio": 1,
+  "rec": "0xf1d2c8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15848353,
+  "len": 114,
+  "ratio": 1,
+  "rec": "0xf1d418",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15848688,
+  "len": 107,
+  "ratio": 1,
+  "rec": "0xf1d560",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15849136,
+  "len": 97,
+  "ratio": 1,
+  "rec": "0xf1d718",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15851488,
+  "len": 104,
+  "ratio": 1,
+  "rec": "0xf1e050",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15852975,
+  "len": 104,
+  "ratio": 1,
+  "rec": "0xf1e618",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15853616,
+  "len": 106,
+  "ratio": 1,
+  "rec": "0xf1e8a0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15854232,
+  "len": 98,
+  "ratio": 1,
+  "rec": "0xf1eb00",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15872907,
+  "len": 110,
+  "ratio": 1,
+  "rec": "0xf23400",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15873104,
+  "len": 113,
+  "ratio": 1,
+  "rec": "0xf234c8",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15873368,
+  "len": 102,
+  "ratio": 1,
+  "rec": "0xf235c0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15873856,
+  "len": 104,
+  "ratio": 1,
+  "rec": "0xf237b0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15874292,
+  "len": 97,
+  "ratio": 1,
+  "rec": "0xed24b0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15874995,
+  "len": 99,
+  "ratio": 1,
+  "rec": "0xf23c18",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15876200,
+  "len": 100,
+  "ratio": 1,
+  "rec": "0xf240d0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15876568,
+  "len": 107,
+  "ratio": 1,
+  "rec": "0xf24248",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ },
+ {
+  "off": 15876944,
+  "len": 109,
+  "ratio": 1,
+  "rec": "0xf243c0",
+  "head": "C:\\Users\\Ibaall\\.cargo\\registry\\src\\index.crat"
+ }
+]

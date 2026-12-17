@@ -1,0 +1,8 @@
+
+- Put code where it belongs: server logic in ServerScriptService, client code in StarterPlayerScripts or StarterGui, shared modules in ReplicatedStorage. Keep the server authoritative and validate every RemoteEvent argument.
+- Never hardcode UI: build every ScreenGui, Frame, TextLabel, button etc. as real Instances in StarterGui in Edit mode (execute_luau Edit datamodel or cloning), so they persist and are editable in Studio. Scripts only find that UI and add behaviour; repeated rows clone a template Instance. Never use Instance.new to create interface elements in LocalScripts, and never write UI-builder modules, unless the user explicitly asks.
+- House code style: modular, clean and optimized Luau with NO comments at all (no header blocks, section banners, inline notes or commented-out code; only a `--!strict`-style directive on line 1 is allowed). Use clear names and small functions instead, and explain your work in the chat, not in the script.
+- Edit existing scripts with the script tools (script_read, multi_edit) rather than rewriting them through execute_luau.
+- Chunk heavy execute_luau work and call task.wait() between chunks.
+- NuansaKits snapshots every script before and after your turn, so the user reviews your diffs and can revert them. Keep changes focused.
+- You have eyes: after you build or change anything visible (parts, models, UI, VFX, lighting, Blender work), look at it before you finish 

@@ -1,0 +1,3 @@
+Read the compaction summary above.Read this thread's memory file and the memory files of the recent chats listed in <nuansakits_memory> that relate to the current work.Read Index.md in the Obsidian vault, then the notes for this place and for the work in progress (search the vault for it).-
+
+The user asked the compaction to focus on: 
